@@ -17,7 +17,7 @@
     // IMPORTANT : la ligne ci-dessous doit être mise à jour à CHAQUE
     // nouvelle version, en même temps que la constante APP_VERSION.
     (function () {
-      var VERSION_ATTENDUE = "v3.1590.0";
+      var VERSION_ATTENDUE = "v3.1591.0";
       if (sessionStorage.getItem("ecogest_precheck_fait") === VERSION_ATTENDUE) return;
       fetch(location.pathname + "?_precheck=" + Date.now(), { cache: "no-store" })
         .then(function (res) {
@@ -60,7 +60,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
   <meta http-equiv="Pragma" content="no-cache"/>
   <meta http-equiv="Expires" content="0"/>
-  <title>ECOGEST v3.1590.0 — École Supérieure de Rabat</title>
+  <title>ECOGEST v3.1591.0 — École Supérieure de Rabat</title>
   <script src="./react.production.min.js"></script>
   <script src="./react-dom.production.min.js"></script>
   <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable','Segoe UI',Roboto,Helvetica,Arial,sans-serif}#root{height:100vh}
@@ -111,7 +111,7 @@
       <img src="data:image/png;base64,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" style="width:120px;background:white;padding:10px;border-radius:12px;" alt="ESR"/>
       <div style="font-size:22px;font-weight:700">ECOGEST</div>
       <div style="font-size:14px;opacity:0.7">Connexion SharePoint...</div>
-      <div style="font-size:11px;opacity:0.4">v3.1590.0 — 2 Octobre 2026</div>
+      <div style="font-size:11px;opacity:0.4">v3.1591.0 — 2 Octobre 2026</div>
     </div>
   </div>
   <script>
@@ -15365,7 +15365,6 @@ const COULEURS_ONGLETS_PROF = {
   vacations: { c1: "#15803d", c2: "#4ade80", fond: "#EAF3DE", texte: "#27500A", bord: "#C0DD97" },
   documents: { c1: "#0369a1", c2: "#38bdf8", fond: "#E0F2FE", texte: "#075985", bord: "#BAE6FD" }
 };
-const COULEURS_CHEVRONS_POINTAGE = { Retard: "#C2410C", Brouillon: "#475569", Soumise: "#d97706", ValideeIliass: "#4f46e5", Terminee: "#16a34a", Tous: "#1E3A6E" };
 const ROUGE_ACTION = "#DC2626";
 const ICONES_POINTAGE = {
   testProf: ["M9 3h6", "M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2 -3l-5 -9v-6", "M7 15h10"],
@@ -15588,139 +15587,228 @@ function DocumentsProfesseur({ professeur, role, user, toast }) {
     "\u{1F5D1}\uFE0F Supprimer"
   ))))));
 }
-const VOLETS_POINTAGE = {
-  Soumise: { titre: "\xC0 valider", c1: "#B91C1C", c2: "#EF4444", fond: "#FEF2F2", texte: "#991B1B" },
-  ValideeIliass: { titre: "Paiement en cours", c1: "#3730A3", c2: "#6366F1", fond: "#EEF2FF", texte: "#3730A3" },
-  Brouillon: { titre: "Brouillons", c1: "#334155", c2: "#64748B", fond: "#F1F5F9", texte: "#334155" },
-  Terminee: { titre: "Termin\xE9es et pay\xE9es", c1: "#15803D", c2: "#22C55E", fond: "#F0FDF4", texte: "#166534" },
-  Retard: { titre: "Mois pass\xE9s non soumis", c1: "#9A3412", c2: "#EA580C", fond: "#FFF7ED", texte: "#9A3412" }
-};
 function ficheNonSoumiseEchue(fiche, data) {
   return !!fiche?.mois && etapeFiche(fiche) === "Brouillon" && fiche.mois < moisFichePrev(today(), jourDebutFichePrev(data));
 }
-const MOIS_COURTS_POINTAGE = ["Janv.", "F\xE9vr.", "Mars", "Avr.", "Mai", "Juin", "Juil.", "Ao\xFBt", "Sept.", "Oct.", "Nov.", "D\xE9c."];
-function ListeVoletPointage({ groupe, vueSimple, annee, moisAnnee, seances, fichesDe, nomComplet, initiales, selId, choisir, montants, marquer, estEchue = null, jourDebut = 26 }) {
-  const aEtape = (g, k) => k === "Retard" ? estEchue(g) : etapeFiche(g) === k;
-  const [tri, setTri] = useState("nom");
-  const [moisFiltre, setMoisFiltre] = useState("");
+const etatFicheTableau = (fiche, data) => ficheNonSoumiseEchue(fiche, data) ? "Retard" : etapeFiche(fiche);
+function TableauFichesProfesseurs({ data, professeurs, fichesDe, nomComplet, initiales, annee, setAnnee, filtre, setFiltre, recherche, setRecherche, options, setOptions, montants, marquer, ouvrir, retourId }) {
+  const [petit, setPetit] = useState(() => window.innerWidth <= 760);
+  useEffect(() => {
+    const surRedim = () => setPetit(window.innerWidth <= 760);
+    window.addEventListener("resize", surRedim);
+    return () => window.removeEventListener("resize", surRedim);
+  }, []);
+  const zone = useRef(null);
+  useEffect(() => {
+    if (!retourId) return;
+    const t = setTimeout(() => {
+      const el = zone.current?.querySelector(`[data-prof="${String(retourId).replace(/"/g, "")}"]`);
+      el?.scrollIntoView({ block: "center" });
+      el?.classList.add("eco-tf-retour");
+    }, 80);
+    return () => clearTimeout(t);
+  }, []);
+  const { tri, sens, mois, enMontant, douze } = options;
+  const regler = (x) => setOptions((o) => ({ ...o, ...x }));
+  const jourDebut = jourDebutFichePrev(data);
   const bilans = /* @__PURE__ */ new Map();
-  seances.forEach((x) => {
-    const b = bilans.get(x.ficheId) || { n: 0, h: 0, confirmees: 0, examinees: 0 };
+  (data.pointageSeances || []).forEach((x) => {
+    const b = bilans.get(x.ficheId) || { n: 0, h: 0, confirmees: 0, attente: 0 };
     b.n++;
     if (x.statut !== "Rejetee") b.h += x.nbHeures || 0;
     if (x.confirmee) b.confirmees++;
-    if (x.statut !== "EnAttente") b.examinees++;
+    if (x.statut === "EnAttente") b.attente++;
     bilans.set(x.ficheId, b);
   });
-  const bilanDe = (g) => bilans.get(g.id) || { n: 0, h: 0, confirmees: 0, examinees: 0 };
-  const nb = (n) => String(Math.round(n * 100) / 100).replace(".", ",");
-  const pluriel = (n, mot) => n + " " + mot + (n > 1 ? "s" : "");
+  const bilanDe = (g) => bilans.get(g.id) || { n: 0, h: 0, confirmees: 0, attente: 0 };
+  const etatDe = (g) => etatFicheTableau(g, data);
+  const attenteDe = (g) => ["Brouillon", "Retard", "Soumise"].includes(etatDe(g)) ? bilanDe(g).attente : 0;
+  const heures = (n) => String(Math.round(n * 100) / 100).replace(".", ",") + " h";
+  const mad = (n) => Math.round(n).toLocaleString("fr-MA");
+  const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
   const moisCourt = (m, avecAn) => {
     const [y, mo] = String(m || "").split("-");
-    return (MOIS_COURTS_POINTAGE[parseInt(mo, 10) - 1] || "\u2014") + (avecAn ? " " + (y || "") : "");
+    return (MOIS_COURTS_POINTAGE[parseInt(mo, 10) - 1] || "\u2014") + (avecAn ? ` ${y || ""}` : "");
   };
   const joursDepuis = (d) => {
     const t = Date.parse(String(d || "").slice(0, 10));
     return isNaN(t) ? null : Math.max(0, Math.round((Date.parse(today()) - t) / 864e5));
   };
-  const depuis = (j) => j === null ? "" : j === 0 ? "aujourd'hui" : "depuis " + j + " j";
-  const avatar = (p, couleur, part, nbFiches, texte) => /* @__PURE__ */ React.createElement("span", { className: "eco-vp-avatar", style: { background: part === null ? couleur : "conic-gradient(" + couleur + " " + Math.round(part * 100) + "%, #E2E8F0 0)" } }, /* @__PURE__ */ React.createElement("span", { style: { background: "#fff", color: texte || couleur } }, initiales(p)), nbFiches > 1 && /* @__PURE__ */ React.createElement("b", { title: pluriel(nbFiches, "fiche") }, nbFiches));
-  const ligne = ({ p, couleur, v, principal, sous, contenu, part, nbFiches, jauge, actions }) => /* @__PURE__ */ React.createElement("div", { key: p.id, className: "eco-vp-ligne" + (selId === p.id ? " actif" : ""), style: { "--vp": couleur, "--vp-fond": v?.fond || "#F8FAFC" } }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "eco-vp-bouton", "aria-pressed": selId === p.id, onClick: () => choisir(p) }, avatar(p, couleur, part, nbFiches, v?.texte), /* @__PURE__ */ React.createElement("span", { className: "eco-vp-nom", title: nomComplet(p) || p.email }, nomComplet(p) || p.email), /* @__PURE__ */ React.createElement("span", { className: "eco-vp-principal" }, principal), /* @__PURE__ */ React.createElement("span", { className: "eco-vp-contenu" }, contenu), /* @__PURE__ */ React.createElement("span", { className: "eco-vp-sous" }, sous)), actions, jauge > 0 && /* @__PURE__ */ React.createElement("span", { className: "eco-vp-jauge", "aria-hidden": "true", style: { width: Math.max(3, Math.round(jauge * 100)) + "%" } }));
-  const trier = (liste, valeur) => [...liste].sort((a, b) => (tri === "valeur" ? valeur(b) - valeur(a) : 0) || nomComplet(a.p).localeCompare(nomComplet(b.p), "fr", { sensitivity: "base" }));
-  const boutonTri = (libelle) => /* @__PURE__ */ React.createElement("span", { className: "eco-vp-tri", role: "group", "aria-label": "Trier la liste" }, [
-    ["nom", "A\u2013Z"],
-    ["valeur", libelle]
-  ].map(([k, l]) => /* @__PURE__ */ React.createElement("button", { key: k, type: "button", "aria-pressed": tri === k, onClick: () => setTri(k) }, l)));
-  if (vueSimple) {
-    const lignes = groupe.map((x) => {
-      const fiches = fichesDe(x.p);
-      return { p: x.p, fiches, h: fiches.reduce((t, g) => t + bilanDe(g).h, 0) };
-    });
-    const moisActuel = today().slice(0, 7);
-    return /* @__PURE__ */ React.createElement("div", { className: "eco-vp" }, /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete", style: { background: "linear-gradient(120deg, #1a2f5e 0%, #3b5ba5 100%)" } }, /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete-l1" }, /* @__PURE__ */ React.createElement("span", { className: "eco-vp-titre" }, "Ann\xE9e ", annee), /* @__PURE__ */ React.createElement("span", { className: "eco-vp-total" }, pluriel(lignes.length, "professeur"))), /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete-l2" }, /* @__PURE__ */ React.createElement("span", { className: "eco-vp-legende" }, ["Brouillon", "Soumise", "ValideeIliass", "Terminee"].map((k) => /* @__PURE__ */ React.createElement("span", { key: k }, /* @__PURE__ */ React.createElement("i", { style: { background: VOLETS_POINTAGE[k].c2 } }), { Brouillon: "Brouillon", Soumise: "\xC0 valider", ValideeIliass: "En paiement", Terminee: "Pay\xE9e" }[k]))), boutonTri("Heures"))), trier(lignes, (l) => l.h).map(
-      ({ p, fiches, h }) => ligne({
-        p,
-        couleur: fiches.length ? "#1E3A6E" : "#94A3B8",
-        part: null,
-        nbFiches: 0,
-        principal: h ? nb(h) + " h" : "\u2014",
-        sous: fiches.length ? pluriel(fiches.length, "fiche") : "aucune fiche",
-        contenu: /* @__PURE__ */ React.createElement("span", { className: "eco-vp-frise" }, moisAnnee.map((m) => {
-          const g = fiches.find((z) => z.mois === m);
-          const v = g && VOLETS_POINTAGE[etapeFiche(g)];
-          return /* @__PURE__ */ React.createElement(
-            "i",
-            {
-              key: m,
-              className: (v ? "plein" : "") + (m === moisActuel ? " courant" : ""),
-              style: v ? { background: v.c2 } : void 0,
-              title: moisCourt(m, true) + " \u2014 " + (v ? v.titre + " \xB7 " + nb(bilanDe(g).h) + " h" : "aucune fiche")
-            },
-            moisCourt(m).charAt(0)
-          );
-        }))
-      })
-    ));
-  }
-  const etapes = estEchue ? ["Retard"] : ["Soumise", "ValideeIliass", "Brouillon", "Terminee"].filter((k) => groupe.some((x) => x.fiche && etapeFiche(x.fiche) === k));
-  const sansFiche = groupe.filter((x) => !x.fiche);
-  return /* @__PURE__ */ React.createElement(React.Fragment, null, etapes.map((k) => {
-    const v = VOLETS_POINTAGE[k];
-    const toutes = groupe.filter((x) => x.fiche && aEtape(x.fiche, k)).map((x) => ({ p: x.p, taux: parseFloat(x.p.tarifHoraire) || 0, fiches: fichesDe(x.p).filter((g) => aEtape(g, k)) }));
-    const brouillon = k === "Brouillon" || k === "Retard";
-    const moisPresents = [...new Set(toutes.flatMap((l) => l.fiches.map((g) => g.mois)).filter(Boolean))].sort();
-    const mf = etapes.length === 1 && moisPresents.includes(moisFiltre) ? moisFiltre : "";
-    const lignes = toutes.map((l) => {
-      const fiches = [...l.fiches].filter((g) => !mf || g.mois === mf).sort((a, b) => String(a.mois).localeCompare(String(b.mois)));
-      const h = fiches.reduce((t, g) => t + bilanDe(g).h, 0);
-      return { ...l, fiches, h, valeur: montants ? h * l.taux : h };
-    }).filter((l) => l.fiches.length > 0);
-    const total = lignes.reduce((t, l) => t + l.valeur, 0);
-    const maxi = Math.max(1, ...lignes.map((l) => l.valeur));
-    const nbFiches = lignes.reduce((n, l) => n + l.fiches.length, 0);
-    const texteValeur = (n) => montants ? formatMAD(n) : nb(n) + " h";
-    const aValider = brouillon ? lignes.reduce((n, l) => n + l.fiches.reduce((t, g) => t + bilanDe(g).n - bilanDe(g).examinees, 0), 0) : 0;
-    return /* @__PURE__ */ React.createElement("div", { className: "eco-vp", key: k }, /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete", style: { background: "linear-gradient(120deg, " + v.c1 + " 0%, " + v.c2 + " 100%)" } }, /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete-l1" }, /* @__PURE__ */ React.createElement("span", { className: "eco-vp-titre" }, v.titre), /* @__PURE__ */ React.createElement("span", { className: "eco-vp-total" }, texteValeur(total))), /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete-l2" }, /* @__PURE__ */ React.createElement("span", null, pluriel(nbFiches, "fiche"), " \xB7 ", pluriel(lignes.length, "professeur")), boutonTri(montants ? "Montant" : "Heures")), k === "Retard" && /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11, fontWeight: 600, lineHeight: 1.35 } }, "P\xE9riode termin\xE9e, fiche pas encore soumise par le professeur"), aValider > 0 && /* @__PURE__ */ React.createElement("div", { className: "eco-vp-avalider" }, "\u23F3 ", pluriel(aValider, "s\xE9ance"), " en attente de validation"), etapes.length === 1 && moisPresents.length > 1 && /* @__PURE__ */ React.createElement("div", { className: "eco-vp-mois", role: "group", "aria-label": "Filtrer par mois" }, ["", ...moisPresents].map((m) => /* @__PURE__ */ React.createElement("button", { key: m || "tous", type: "button", "aria-pressed": mf === m, onClick: () => setMoisFiltre(m), title: m ? "Fiches de " + moisCourt(m, true) : "Tous les mois" }, m ? moisCourt(m) : "Tous", /* @__PURE__ */ React.createElement("b", null, m ? toutes.reduce((n, l) => n + l.fiches.filter((g) => g.mois === m).length, 0) : toutes.reduce((n, l) => n + l.fiches.length, 0)))))), trier(lignes, (l) => l.valeur).map(({ p, taux, fiches, valeur }) => {
-      const bs = fiches.map(bilanDe);
-      const nSeances = bs.reduce((n, b) => n + b.n, 0);
-      const faites = bs.reduce((n, b) => n + (brouillon ? b.confirmees : b.examinees), 0);
-      const anciennete = joursDepuis(
-        fiches.map((g) => k === "Soumise" ? g.dateSoumission : k === "ValideeIliass" ? g.dateValidation : k === "Retard" ? periodeFichePrev(g.mois, jourDebut).fin : "").filter(Boolean).sort()[0]
-      );
-      const dernierPaiement = k === "Terminee" ? fiches.map((g) => g.datePaiement).filter(Boolean).sort().pop() : "";
-      const sous = {
-        Brouillon: nSeances ? faites + "/" + nSeances + " confirm\xE9e" + (faites > 1 ? "s" : "") : "fiche vide",
-        Retard: nSeances ? "termin\xE9e " + depuis(anciennete) : "fiche vide",
-        Soumise: depuis(anciennete),
-        ValideeIliass: depuis(anciennete),
-        Terminee: dernierPaiement ? "le " + formatDateFR(dernierPaiement).slice(0, 5) : ""
-      }[k];
-      const alerte = k === "Soumise" && anciennete >= 7 || k === "ValideeIliass" && anciennete >= 30;
-      const enAttente = k === "Soumise" || brouillon ? bs.reduce((n, b) => n + b.n - b.examinees, 0) : 0;
-      return ligne({
-        p,
-        v,
-        couleur: v.c2,
-        part: brouillon || k === "Soumise" ? nSeances ? faites / nSeances : 0 : null,
-        nbFiches: fiches.length,
-        jauge: k === "ValideeIliass" ? valeur / maxi : 0,
-        principal: montants && !taux ? /* @__PURE__ */ React.createElement("em", null, "taux manquant") : texteValeur(valeur),
-        sous: alerte ? /* @__PURE__ */ React.createElement("em", { title: "En attente depuis longtemps" }, sous) : sous,
-        contenu: /* @__PURE__ */ React.createElement(React.Fragment, null, !(marquer && (k === "ValideeIliass" || k === "Terminee")) && fiches.map((g) => /* @__PURE__ */ React.createElement("span", { key: g.id, className: "eco-vp-puce", title: moisCourt(g.mois, true) + " \xB7 " + nb(bilanDe(g).h) + " h" + (g.datePaiement ? " \xB7 pay\xE9e le " + formatDateFR(g.datePaiement) : "") }, k === "Terminee" ? "\u2713 " : "", moisCourt(g.mois, fiches.length === 1), fiches.length > 1 && montants && taux > 0 && /* @__PURE__ */ React.createElement("b", null, Math.round(bilanDe(g).h * taux).toLocaleString("fr-MA")), fiches.length === 1 && /* @__PURE__ */ React.createElement("b", null, nb(bilanDe(g).h), " h"))), enAttente > 0 && /* @__PURE__ */ React.createElement("span", { className: "eco-vp-puce attente", title: pluriel(enAttente, "s\xE9ance") + " en attente de validation" }, "\u23F3 ", pluriel(enAttente, "s\xE9ance"), " ", brouillon ? "\xE0 valider" : "\xE0 examiner"), k === "Soumise" && nSeances > 0 && enAttente === 0 && /* @__PURE__ */ React.createElement("span", { className: "eco-vp-puce pret" }, "Pr\xEAte \xE0 valider"), marquer && (k === "ValideeIliass" || k === "Terminee") && /* @__PURE__ */ React.createElement("span", { className: "eco-vp-puce" }, pluriel(nSeances, "s\xE9ance"), " ", /* @__PURE__ */ React.createElement("b", null, nb(bs.reduce((n, b) => n + b.h, 0)), " h"))),
-        actions: marquer && (k === "ValideeIliass" || k === "Terminee") ? /* @__PURE__ */ React.createElement("div", { className: "eco-vp-actions" }, fiches.map((g) => /* @__PURE__ */ React.createElement("div", { key: g.id }, /* @__PURE__ */ React.createElement("span", null, moisCourt(g.mois, true)), /* @__PURE__ */ React.createElement("b", null, montants && taux ? formatMAD(bilanDe(g).h * taux) : nb(bilanDe(g).h) + " h"), /* @__PURE__ */ React.createElement(
-          "button",
-          {
-            type: "button",
-            className: k === "Terminee" ? "paye" : "",
-            onClick: () => marquer(g, k !== "Terminee"),
-            title: k === "Terminee" ? "Pay\xE9e le " + formatDateFR(g.datePaiement) + (g.payePar ? " par " + g.payePar : "") + " \u2014 cliquer pour annuler" : "Confirmer que cette fiche a \xE9t\xE9 r\xE9ellement pay\xE9e"
-          },
-          k === "Terminee" ? "\u2713 Pay\xE9e" : "\u{1F4B5} Marquer pay\xE9e"
-        )))) : null
-      });
-    }));
-  }), sansFiche.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "eco-vp" }, /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete", style: { background: "#64748B" } }, /* @__PURE__ */ React.createElement("div", { className: "eco-vp-tete-l1" }, /* @__PURE__ */ React.createElement("span", { className: "eco-vp-titre" }, "Sans fiche ce mois"), /* @__PURE__ */ React.createElement("span", { className: "eco-vp-total" }, sansFiche.length))), sansFiche.map((x) => ligne({ p: x.p, couleur: "#94A3B8", part: null, nbFiches: 0, principal: "\u2014", sous: "", contenu: /* @__PURE__ */ React.createElement("span", { className: "eco-vp-puce" }, "Aucune fiche de pointage") }))));
+  const depuis = (j) => j === null ? "" : j === 0 ? "aujourd'hui" : `depuis ${j} j`;
+  const plusAncien = (dates) => joursDepuis(dates.filter(Boolean).sort()[0]);
+  const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const tous = professeurs.map((p) => ({ p, taux: parseFloat(p.tarifHoraire) || 0, fiches: fichesDe(p) }));
+  const compte = { Retard: 0, Soumise: 0, ValideeIliass: 0, Terminee: 0, Brouillon: 0 };
+  let nbFiches = 0;
+  let nbSeancesAttente = 0;
+  let aPayer = 0;
+  let sansTaux = 0;
+  tous.forEach(
+    ({ taux, fiches }) => fiches.forEach((g) => {
+      const k = etatDe(g);
+      nbFiches++;
+      if (k in compte) compte[k]++;
+      nbSeancesAttente += attenteDe(g);
+      if (k === "ValideeIliass") {
+        aPayer += bilanDe(g).h * taux;
+        if (!taux) sansTaux++;
+      }
+    })
+  );
+  const correspond = (g) => (!mois || g.mois === mois) && (!filtre || (filtre === "Seances" ? attenteDe(g) > 0 : etatDe(g) === filtre));
+  const q = norm(recherche.trim());
+  const filtreActif = !!(filtre || mois);
+  const lignes = tous.filter((l) => !q || norm(`${l.p.prenom} ${l.p.nom} ${l.p.prenom} ${l.p.email}`).includes(q)).filter((l) => filtreActif ? l.fiches.some(correspond) : !!q || l.fiches.length > 0 || l.p.principal !== false && (!l.p.type || l.p.type === "Vacataire")).map((l) => {
+    const retenues = l.fiches.filter(correspond);
+    const payables = filtre ? retenues : retenues.filter((g) => etatDe(g) === "ValideeIliass");
+    const hPayables = payables.reduce((t, g) => t + bilanDe(g).h, 0);
+    return { ...l, retenues, h: retenues.reduce((t, g) => t + bilanDe(g).h, 0), montant: hPayables * l.taux, tauxManquant: !l.taux && hPayables > 0 };
+  }).sort((a, b) => {
+    const ecart = tri === "heures" ? a.h - b.h : tri === "montant" ? a.montant - b.montant : 0;
+    return ecart * sens || nomComplet(a.p).localeCompare(nomComplet(b.p), "fr", { sensitivity: "base" }) * (tri === "nom" ? sens : 1);
+  });
+  const moisAnnee = moisDeAnneeUniversitaire(annee, moisDebutAnneeUniversitaire(data.semestresDates));
+  const moisCourant = moisFichePrev(today(), jourDebut);
+  const avecFiche = [...new Set(tous.flatMap((l) => l.fiches.map((g) => g.mois)).filter(Boolean))].sort();
+  const reperes = [...avecFiche, ...moisAnnee.includes(moisCourant) ? [moisCourant] : []].sort();
+  const tousMois = [.../* @__PURE__ */ new Set([...moisAnnee, ...avecFiche])].sort();
+  const colonnes = douze || !reperes.length ? tousMois : tousMois.filter((m) => m >= reperes[0] && m <= reperes[reperes.length - 1]);
+  const totalMois = (m) => lignes.reduce((t, l) => t + l.retenues.filter((g) => g.mois === m).reduce((s, g) => s + bilanDe(g).h * (enMontant ? l.taux : 1), 0), 0);
+  const titreMontant = { "": "\xC0 payer", ValideeIliass: "\xC0 payer", Terminee: "Pay\xE9" }[filtre] || "Montant";
+  const ordre = lignes.map((l) => l.p.id);
+  const caseFiche = (l, g, avecMois) => {
+    const e = ETATS_FICHES[etatDe(g)] || ETATS_FICHES.Brouillon;
+    const b = bilanDe(g);
+    const attente = attenteDe(g);
+    const precision = {
+      Retard: `termin\xE9e ${depuis(joursDepuis(periodeFichePrev(g.mois, jourDebut).fin))}`,
+      Soumise: g.dateSoumission ? `soumise ${depuis(joursDepuis(g.dateSoumission))}` : "",
+      ValideeIliass: g.dateValidation ? `valid\xE9e ${depuis(joursDepuis(g.dateValidation))}` : "",
+      Terminee: g.datePaiement ? `le ${formatDateFR(g.datePaiement)}` : ""
+    }[etatDe(g)];
+    const info = [
+      `${nomComplet(l.p)} \u2014 ${moisCourt(g.mois, true)}`,
+      e.etat + (precision ? ` (${precision})` : ""),
+      heures(b.h) + (montants && l.taux ? ` \xB7 ${mad(b.h * l.taux)} MAD` : ""),
+      b.n ? `${b.confirmees}/${b.n} s\xE9ance(s) confirm\xE9e(s) par le professeur` : "Fiche vide",
+      attente ? `${pluriel(attente, "s\xE9ance")} \xE0 valider` : "",
+      "Cliquer pour ouvrir la fiche"
+    ].filter(Boolean);
+    return /* @__PURE__ */ React.createElement("button", { key: g.id, type: "button", className: `eco-tf-case${filtreActif && !correspond(g) ? " pale" : ""}`, style: { background: e.fond, color: e.texte }, title: info.join("\n"), "aria-label": info.join(", "), onClick: () => ouvrir(l.p, g, ordre) }, avecMois && /* @__PURE__ */ React.createElement("span", null, moisCourt(g.mois)), /* @__PURE__ */ React.createElement("b", null, etatDe(g) === "Terminee" ? "\u2713 " : "", !b.n ? "vide" : enMontant ? l.taux ? mad(b.h * l.taux) : "\u2014" : heures(b.h)), attente > 0 && /* @__PURE__ */ React.createElement("i", null, "\u23F3", attente));
+  };
+  const alerteDe = (l) => {
+    const par = (k) => l.fiches.filter((g) => etatDe(g) === k);
+    const noms = (liste) => [...liste].map((g) => g.mois).sort().map((m) => moisCourt(m)).join(", ");
+    const soumises = par("Soumise");
+    if (soumises.length) return { texte: `${noms(soumises)} \xE0 valider \xB7 ${depuis(plusAncien(soumises.map((g) => g.dateSoumission))) || "soumise"}`, c: ETATS_FICHES.Soumise.texte };
+    const retards = par("Retard");
+    if (retards.length) return { texte: `${noms(retards)} non soumise${retards.length > 1 ? "s" : ""} \xB7 ${depuis(plusAncien(retards.map((g) => periodeFichePrev(g.mois, jourDebut).fin)))}`, c: ETATS_FICHES.Retard.texte };
+    const age = plusAncien(par("ValideeIliass").map((g) => g.dateValidation));
+    if (age >= 30) return { texte: `Paiement en attente ${depuis(age)}`, c: ETATS_FICHES.ValideeIliass.texte };
+    return l.fiches.length ? null : { texte: "Aucune fiche", c: "#64748B" };
+  };
+  const identite = (l) => {
+    const a = alerteDe(l);
+    return /* @__PURE__ */ React.createElement("button", { type: "button", className: "eco-tf-prof", onClick: () => ouvrir(l.p, null, ordre), title: `Ouvrir la page de ${nomComplet(l.p)}` }, /* @__PURE__ */ React.createElement("span", { className: "eco-tf-avatar", "aria-hidden": "true" }, initiales(l.p)), /* @__PURE__ */ React.createElement("span", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("span", { className: "eco-tf-nom" }, nomComplet(l.p) || l.p.email, l.p.principal === false && /* @__PURE__ */ React.createElement("em", null, "Alternatif")), a && /* @__PURE__ */ React.createElement("span", { className: "eco-tf-alerte", style: { color: a.c } }, a.texte)));
+  };
+  const montantDe = (l) => l.tauxManquant ? /* @__PURE__ */ React.createElement("span", { style: { color: "#B45309", fontWeight: 800 } }, "taux manquant") : l.montant ? `${mad(l.montant)} MAD` : "\u2014";
+  const paiements = (l) => marquer && (filtre === "ValideeIliass" || filtre === "Terminee") && /* @__PURE__ */ React.createElement("div", { className: "eco-tf-paiements" }, [...l.retenues].sort((a, b) => String(a.mois).localeCompare(String(b.mois))).map((g) => /* @__PURE__ */ React.createElement("span", { key: g.id }, moisCourt(g.mois, true), " ", /* @__PURE__ */ React.createElement("b", null, montants && l.taux ? `${mad(bilanDe(g).h * l.taux)} MAD` : heures(bilanDe(g).h)), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      className: filtre === "Terminee" ? "paye" : "",
+      onClick: () => marquer(g, filtre !== "Terminee"),
+      title: filtre === "Terminee" ? `Pay\xE9e le ${formatDateFR(g.datePaiement)}${g.payePar ? ` par ${g.payePar}` : ""} \u2014 cliquer pour annuler` : "Confirmer que cette fiche a \xE9t\xE9 r\xE9ellement pay\xE9e"
+    },
+    filtre === "Terminee" ? "\u2713 Pay\xE9e" : "\u{1F4B5} Marquer pay\xE9e"
+  ))));
+  const enTeteTri = (cle, libelle, classe) => {
+    const actif = tri === cle;
+    return /* @__PURE__ */ React.createElement("th", { scope: "col", className: classe, "aria-sort": actif ? sens > 0 ? "ascending" : "descending" : "none" }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => regler({ tri: cle, sens: actif ? -sens : cle === "nom" ? 1 : -1 }), title: `Trier par ${libelle.toLowerCase()}` }, libelle, " ", /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true", style: { opacity: actif ? 1 : 0.35 } }, actif ? sens > 0 ? "\u25B2" : "\u25BC" : "\u2195")));
+  };
+  const puce = (k, libelle, n, point, aide) => /* @__PURE__ */ React.createElement("button", { key: k || "toutes", type: "button", className: "eco-tf-filtre", "aria-pressed": filtre === k, title: aide, onClick: () => setFiltre(filtre === k ? "" : k) }, point && /* @__PURE__ */ React.createElement("i", { style: { background: point } }), libelle, " ", /* @__PURE__ */ React.createElement("b", null, n));
+  const totalH = lignes.reduce((t, l) => t + l.h, 0);
+  const totalM = lignes.reduce((t, l) => t + l.montant, 0);
+  const vide = q ? "Aucun professeur ne correspond \xE0 cette recherche." : filtre === "Retard" && !mois ? "\u2705 Toutes les fiches des mois pass\xE9s ont \xE9t\xE9 soumises." : filtreActif ? "Aucune fiche dans cette cat\xE9gorie." : `Aucun professeur pour ${annee}.`;
+  return /* @__PURE__ */ React.createElement(ZoneAjusteeEcran, { className: "eco-tf", classeAjustee: "eco-tf-ajuste" }, /* @__PURE__ */ React.createElement("style", null, `
+        .eco-tf{display:flex;flex-direction:column;gap:10px;min-width:0}
+        .eco-tf-ajuste{height:var(--hauteur-zone)}
+        .eco-tf-outils{flex:none;display:flex;flex-direction:column;gap:9px;background:#fff;border:1px solid ${C.border};border-radius:12px;padding:10px 12px}
+        .eco-tf-rang{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+        .eco-tf-recherche{position:relative;flex:0 1 270px;min-width:180px}
+        .eco-tf-recherche input{width:100%;box-sizing:border-box;padding:7px 30px 7px 11px;border-radius:8px;border:1px solid ${C.border};font-family:inherit;font-size:13px}
+        .eco-tf-recherche button{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:22px;height:22px;border:none;border-radius:50%;background:#E2E8F0;color:#334155;font-size:11px;font-weight:900;cursor:pointer}
+        .eco-tf-bascule{display:inline-flex;padding:2px;border-radius:8px;background:#EEF2F7}
+        .eco-tf-bascule button{border:none;background:transparent;color:#475569;font-family:inherit;font-size:12px;font-weight:700;padding:5px 11px;border-radius:6px;cursor:pointer}
+        .eco-tf-bascule button[aria-pressed=true]{background:#fff;color:#1a2f5e;box-shadow:0 1px 3px rgba(15,23,42,.18)}
+        .eco-tf-lien{border:1px solid ${C.border};background:#fff;color:#334155;font-family:inherit;font-size:12px;font-weight:700;padding:6px 11px;border-radius:8px;cursor:pointer}
+        .eco-tf-apayer{margin-left:auto;border:none;background:none;font-family:inherit;font-size:12.5px;color:#64748B;font-weight:600;cursor:pointer;padding:4px 2px;text-align:right}
+        .eco-tf-apayer b{font-size:18px;font-weight:900;color:#1a2f5e;margin:0 5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+        .eco-tf-filtre{display:inline-flex;align-items:center;gap:6px;border:1px solid ${C.border};background:#fff;color:#334155;font-family:inherit;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:8px;cursor:pointer;white-space:nowrap}
+        .eco-tf-filtre:hover,.eco-tf-lien:hover{background:#F8FAFC}
+        .eco-tf-filtre i{width:9px;height:9px;border-radius:3px}
+        .eco-tf-filtre b{font-weight:900}
+        .eco-tf-filtre[aria-pressed=true]{background:#1a2f5e;border-color:#1a2f5e;color:#fff}
+        .eco-tf-cadre{flex:0 1 auto;min-height:0;overflow:auto;background:#fff;border:1px solid ${C.border};border-radius:12px;scrollbar-width:thin}
+        .eco-tf table{width:100%;border-collapse:separate;border-spacing:0;font-size:12.5px;color:#1f2937}
+        .eco-tf th{position:sticky;top:0;z-index:2;background:#F1F5F9;color:#475569;font-size:12px;font-weight:800;padding:0;border-bottom:1px solid #CBD5E1;white-space:nowrap}
+        .eco-tf th button{width:100%;border:none;background:none;color:inherit;font:inherit;padding:9px 8px;cursor:pointer;text-align:inherit;white-space:nowrap}
+        .eco-tf th button:hover{color:#1a2f5e}
+        .eco-tf th.choisi{background:#1a2f5e;color:#fff}
+        .eco-tf th.choisi button:hover{color:#fff}
+        .eco-tf th.courant{box-shadow:inset 0 -3px 0 #C2410C}
+        .eco-tf td{padding:5px 6px;border-bottom:1px solid #EEF2F7;text-align:center;background:#fff}
+        .eco-tf .g{text-align:left;position:sticky;left:0;z-index:1;border-right:1px solid #E2E8F0;min-width:225px}
+        .eco-tf th.g,.eco-tf tfoot .g{z-index:3}
+        .eco-tf .d{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:12px;font-weight:700}
+        .eco-tf tbody tr:hover td{background:#F8FAFC}
+        .eco-tf tr.eco-tf-retour td{background:#FFF7ED}
+        .eco-tf tfoot td{position:sticky;bottom:0;z-index:2;background:#F8FAFC;border-top:1px solid #CBD5E1;border-bottom:none;font-weight:800;color:#1a2f5e;padding:8px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+        .eco-tf tfoot td.d{padding-right:12px}
+        .eco-tf-prof{display:flex;align-items:center;gap:9px;width:100%;border:none;background:none;font-family:inherit;text-align:left;color:#1f2937;padding:2px 4px;cursor:pointer;min-width:0}
+        .eco-tf-prof:hover .eco-tf-nom{text-decoration:underline;text-underline-offset:3px}
+        .eco-tf-avatar{flex:none;width:30px;height:30px;border-radius:50%;background:#E8EDF6;color:#1a2f5e;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+        .eco-tf-nom{display:block;font-size:13px;font-weight:700;overflow-wrap:anywhere;line-height:1.3}
+        .eco-tf-nom em{font-style:normal;font-size:10.5px;font-weight:700;color:#475569;background:#EEF2F7;border-radius:5px;padding:1px 6px;margin-left:6px}
+        .eco-tf-alerte{display:block;font-size:11px;font-weight:600;line-height:1.3}
+        .eco-tf-case{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:62px;max-width:100%;border:none;border-radius:7px;padding:6px 7px;font-family:inherit;font-size:12px;cursor:pointer;white-space:nowrap;font-variant-numeric:tabular-nums}
+        .eco-tf-case + .eco-tf-case{margin-top:3px}
+        .eco-tf-case b{font-weight:800}
+        .eco-tf-case i{font-style:normal;font-size:10.5px;font-weight:800;background:#fff;color:#92400E;border-radius:5px;padding:0 4px}
+        .eco-tf-case:hover{box-shadow:0 0 0 2px currentColor}
+        .eco-tf-case.pale{opacity:.32}
+        .eco-tf button:focus-visible{outline:2px solid #2563EB;outline-offset:1px}
+        .eco-tf-paiements{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#334155;padding:2px 4px 5px 43px;text-align:left}
+        .eco-tf-paiements > span{display:inline-flex;align-items:center;gap:7px}
+        .eco-tf-paiements button{border:1px solid #F59E0B;background:#FEF3C7;color:#92400E;font-family:inherit;font-size:11.5px;font-weight:800;border-radius:7px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+        .eco-tf-paiements button.paye{border-color:#15803D;background:#15803D;color:#fff}
+        .eco-tf-vide{padding:34px 16px;text-align:center;color:#64748B;font-size:13px}
+        .eco-tf-carte{padding:10px 11px;border-bottom:1px solid #EEF2F7}
+        .eco-tf-carte.eco-tf-retour{background:#FFF7ED}
+        .eco-tf-carte-tete{display:flex;align-items:flex-start;gap:8px}
+        .eco-tf-carte-tete > :first-child{flex:1}
+        .eco-tf-carte-total{text-align:right;font-size:12.5px;font-weight:800;color:#1a2f5e;white-space:nowrap}
+        .eco-tf-carte-total small{display:block;font-size:11.5px;font-weight:700;color:#475569}
+        .eco-tf-carte-mois{display:flex;flex-wrap:wrap;gap:6px;padding:7px 0 2px 43px}
+        .eco-tf-carte-mois .eco-tf-case{margin:0;padding:8px 9px}
+        .eco-tf-carte .eco-tf-paiements{padding-top:8px}
+        @media (max-width:760px){.eco-tf-recherche{flex:1 1 100%}.eco-tf-apayer{margin-left:0;text-align:left;width:100%}.eco-tf-filtre{padding:8px 11px}}
+      `), /* @__PURE__ */ React.createElement("div", { className: "eco-tf-outils" }, /* @__PURE__ */ React.createElement("div", { className: "eco-tf-rang" }, /* @__PURE__ */ React.createElement("span", { className: "eco-tf-recherche" }, /* @__PURE__ */ React.createElement("input", { value: recherche, onChange: (e) => setRecherche(e.target.value), onKeyDown: (e) => e.key === "Escape" && setRecherche(""), placeholder: "\u{1F50D} Rechercher un professeur\u2026", "aria-label": "Rechercher un professeur" }), recherche && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setRecherche(""), title: "Effacer la recherche", "aria-label": "Effacer la recherche" }, "\u2715")), /* @__PURE__ */ React.createElement(SelAnnee, { compact: true, label: "", value: annee, onChange: (e) => (setAnnee(e.target.value), regler({ mois: "" })) }), montants && /* @__PURE__ */ React.createElement("span", { className: "eco-tf-bascule", role: "group", "aria-label": "Valeur affich\xE9e dans les cases" }, /* @__PURE__ */ React.createElement("button", { type: "button", "aria-pressed": !enMontant, onClick: () => regler({ enMontant: false }) }, "Heures"), /* @__PURE__ */ React.createElement("button", { type: "button", "aria-pressed": enMontant, onClick: () => regler({ enMontant: true }) }, "Montants")), !petit && (douze || colonnes.length < tousMois.length) && /* @__PURE__ */ React.createElement("button", { type: "button", className: "eco-tf-lien", onClick: () => regler({ douze: !douze }) }, douze ? "Mois utiles seulement" : "Afficher toute l'ann\xE9e"), montants && /* @__PURE__ */ React.createElement("button", { type: "button", className: "eco-tf-apayer", onClick: () => setFiltre("ValideeIliass"), title: "Afficher les fiches en cours de paiement" }, "\xC0 payer ", /* @__PURE__ */ React.createElement("b", null, mad(aPayer), " MAD"), " ", pluriel(compte.ValideeIliass, "fiche"), sansTaux > 0 ? ` \xB7 ${sansTaux} sans taux` : "")), /* @__PURE__ */ React.createElement("div", { className: "eco-tf-rang", role: "group", "aria-label": "Filtrer les fiches par \xE9tat" }, puce("", "Toutes les fiches", nbFiches, "", "Toutes les fiches de l'ann\xE9e"), ["Retard", "Soumise", "ValideeIliass", "Terminee", "Brouillon"].map((k) => puce(k, ETATS_FICHES[k].filtre, compte[k], ETATS_FICHES[k].point, ETATS_FICHES[k].aide)), (nbSeancesAttente > 0 || filtre === "Seances") && puce("Seances", "\u23F3 S\xE9ances \xE0 valider", nbSeancesAttente, "", "Fiches contenant des s\xE9ances en attente de votre validation"), petit && avecFiche.length > 1 && /* @__PURE__ */ React.createElement("select", { value: mois, onChange: (e) => regler({ mois: e.target.value }), "aria-label": "Mois affich\xE9", className: "eco-tf-lien" }, /* @__PURE__ */ React.createElement("option", { value: "" }, "Tous les mois"), avecFiche.map((m) => /* @__PURE__ */ React.createElement("option", { key: m, value: m }, moisCourt(m, true)))))), /* @__PURE__ */ React.createElement("div", { className: "eco-tf-cadre", ref: zone }, !lignes.length ? /* @__PURE__ */ React.createElement("div", { className: "eco-tf-vide" }, vide, (filtreActif || q) && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12 } }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "eco-tf-lien", onClick: () => (setFiltre(""), setRecherche(""), regler({ mois: "" })) }, "Afficher toutes les fiches"))) : petit ? /* @__PURE__ */ React.createElement(React.Fragment, null, lignes.map((l) => /* @__PURE__ */ React.createElement("div", { key: l.p.id, "data-prof": l.p.id, className: "eco-tf-carte" }, /* @__PURE__ */ React.createElement("div", { className: "eco-tf-carte-tete" }, identite(l), /* @__PURE__ */ React.createElement("span", { className: "eco-tf-carte-total" }, l.h ? heures(l.h) : "\u2014", montants && (l.montant > 0 || l.tauxManquant) && /* @__PURE__ */ React.createElement("small", null, montantDe(l)))), l.fiches.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "eco-tf-carte-mois" }, [...l.fiches].filter((g) => !filtreActif || correspond(g)).sort((a, b) => String(a.mois).localeCompare(String(b.mois))).map((g) => caseFiche(l, g, true))), paiements(l))), /* @__PURE__ */ React.createElement("div", { className: "eco-tf-carte", style: { background: "#F8FAFC", fontWeight: 800, color: "#1a2f5e", fontSize: 12.5 } }, pluriel(lignes.length, "professeur"), " \xB7 ", heures(totalH), montants ? ` \xB7 ${titreMontant.toLowerCase()} : ${mad(totalM)} MAD` : "")) : /* @__PURE__ */ React.createElement("table", null, /* @__PURE__ */ React.createElement("thead", null, /* @__PURE__ */ React.createElement("tr", null, enTeteTri("nom", "Professeur", "g"), colonnes.map((m) => /* @__PURE__ */ React.createElement("th", { key: m, scope: "col", className: `${mois === m ? "choisi" : ""}${m === moisCourant ? " courant" : ""}` }, /* @__PURE__ */ React.createElement("button", { type: "button", "aria-pressed": mois === m, style: { textAlign: "center" }, onClick: () => regler({ mois: mois === m ? "" : m }), title: mois === m ? "Afficher tous les mois" : `Afficher seulement ${moisCourt(m, true)}${m === moisCourant ? " (p\xE9riode en cours)" : ""}` }, moisCourt(m), " ", /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 600, opacity: 0.75 } }, m.slice(2, 4))))), enTeteTri("heures", "Heures", "d"), montants && enTeteTri("montant", titreMontant, "d"))), /* @__PURE__ */ React.createElement("tbody", null, lignes.map((l) => /* @__PURE__ */ React.createElement(React.Fragment, { key: l.p.id }, /* @__PURE__ */ React.createElement("tr", { "data-prof": l.p.id }, /* @__PURE__ */ React.createElement("td", { className: "g" }, identite(l)), colonnes.map((m) => {
+    const f = l.fiches.filter((g) => g.mois === m);
+    return /* @__PURE__ */ React.createElement("td", { key: m }, f.length ? f.map((g) => caseFiche(l, g)) : /* @__PURE__ */ React.createElement("span", { style: { color: "#CBD5E1" } }, "\u2013"));
+  }), /* @__PURE__ */ React.createElement("td", { className: "d" }, l.h ? heures(l.h) : "\u2014"), montants && /* @__PURE__ */ React.createElement("td", { className: "d" }, montantDe(l))), paiements(l) && /* @__PURE__ */ React.createElement("tr", null, /* @__PURE__ */ React.createElement("td", { colSpan: colonnes.length + 2 + (montants ? 1 : 0), style: { textAlign: "left" } }, paiements(l)))))), /* @__PURE__ */ React.createElement("tfoot", null, /* @__PURE__ */ React.createElement("tr", null, /* @__PURE__ */ React.createElement("td", { className: "g", style: { paddingLeft: 12 } }, "Total \xB7 ", pluriel(lignes.length, "professeur")), colonnes.map((m) => {
+    const t = totalMois(m);
+    return /* @__PURE__ */ React.createElement("td", { key: m }, !t ? "\u2013" : enMontant ? mad(t) : heures(t));
+  }), /* @__PURE__ */ React.createElement("td", { className: "d" }, heures(totalH)), montants && /* @__PURE__ */ React.createElement("td", { className: "d" }, mad(totalM), " MAD"))))));
 }
+const MOIS_COURTS_POINTAGE = ["Janv.", "F\xE9vr.", "Mars", "Avr.", "Mai", "Juin", "Juil.", "Ao\xFBt", "Sept.", "Oct.", "Nov.", "D\xE9c."];
+const ETATS_FICHES = {
+  Retard: { filtre: "Non soumises", etat: "Non soumise", fond: "#FEE2E2", texte: "#991B1B", point: "#DC2626", aide: "Mois pass\xE9s : p\xE9riode termin\xE9e, fiche pas encore soumise par le professeur" },
+  Soumise: { filtre: "\xC0 valider", etat: "\xC0 valider", fond: "#FEF3C7", texte: "#92400E", point: "#D97706", aide: "Fiches soumises, \xE0 valider par Iliass Elmzioui" },
+  ValideeIliass: { filtre: "En paiement", etat: "En paiement", fond: "#E0E7FF", texte: "#3730A3", point: "#4F46E5", aide: "Fiches valid\xE9es, paiement en cours de traitement" },
+  Terminee: { filtre: "Pay\xE9es", etat: "Pay\xE9e", fond: "#DCFCE7", texte: "#166534", point: "#16A34A", aide: "Paiement effectu\xE9" },
+  Brouillon: { filtre: "Brouillons en cours", etat: "Brouillon en cours", fond: "#EEF2F7", texte: "#475569", point: "#94A3B8", aide: "Mois en cours ou \xE0 venir : saisie par le professeur" }
+};
 function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, pointageFiltreCible, setPointageFiltreCible }) {
   const [vue, setVue] = useState("fiches");
   const allerA = (cible) => {
@@ -15729,18 +15817,21 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
   };
   const canEdit = role === "administrateur";
   const [annee, setAnnee] = useState(ANNEE_UNIVERSITAIRE_PAR_DEFAUT);
-  const [mois, setMois] = useState(today().slice(0, 7));
   const [filtre, setFiltre] = useState("");
   const [recherche, setRecherche] = useState("");
   const [selId, setSelId] = useState(null);
-  const [etapeVolet, setEtapeVolet] = useState("");
+  const [optionsTableau, setOptionsTableau] = useState({ tri: "nom", sens: 1, mois: "", enMontant: false, douze: false });
+  const ordreTableau = useRef([]);
+  const dernierProf = useRef(null);
+  const ficheDepuisTableau = useRef(false);
   const [onglet, setOnglet] = useState("pointage");
   const [ficheOuverteId, setFicheOuverteId] = useState(null);
   const [edition, setEdition] = useState(null);
-  const [voletListe, setVoletListe] = useState("");
   useEffect(() => {
     if (!pointageFiltreCible) return;
     setVue("fiches");
+    setSelId(null);
+    setFicheOuverteId(null);
     setFiltre(pointageFiltreCible === "Toutes" ? "" : pointageFiltreCible === "ReceptionAccusee" ? "ValideeIliass" : pointageFiltreCible);
     setPointageFiltreCible?.(null);
   }, [pointageFiltreCible]);
@@ -15758,11 +15849,6 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
   const heuresDe = (ficheId) => seancesDe(ficheId).filter((s) => s.statut !== "Rejetee").reduce((t, s) => t + (s.nbHeures || 0), 0);
   const peutVoirMontants = role === "administrateur" || EMAILS_ETAT_VACATIONS.includes((user?.email || "").toLowerCase());
   const peutMarquerPayeeVolet = EMAILS_FICHE_PAYEE.includes((user?.email || "").toLowerCase());
-  const compteurs = { Brouillon: 0, Soumise: 0, ValideeIliass: 0, Terminee: 0 };
-  fiches.forEach((f) => {
-    const k = etapeFiche(f);
-    if (k in compteurs) compteurs[k]++;
-  });
   const moisLabel = (m) => {
     if (!m) return "";
     const [y, mo] = m.split("-");
@@ -15773,52 +15859,26 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
   const modulesDe = (p) => (data.cours || []).filter((c) => cinDe(p) && String(c.professeurCin || "").trim().toUpperCase() === cinDe(p));
   const fichesDe = (p) => fiches.filter((f) => f.professeurId === p.id).sort((a, b) => b.mois.localeCompare(a.mois));
   const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const profs = (data.professeurs || []).filter((p) => p.statut !== "Inactif" || fiches.some((f) => f.professeurId === p.id)).map((p) => {
-    const ficheMois = fiches.find((f) => f.professeurId === p.id && f.mois === mois) || null;
-    const ficheFiltre = filtre ? fichesDe(p).find((f) => etapeFiche(f) === filtre) || null : null;
-    const fiche = filtre ? ficheFiltre : ficheMois;
-    const enAttente = fiche ? seancesDe(fiche.id).filter((s) => s.statut === "EnAttente").length : 0;
-    return { p, fiche, enAttente, aTraiter: !!fiche && fiche.statut === "Soumise" };
-  }).filter((x) => !filtre || x.fiche).filter((x) => !recherche.trim() || norm(`${x.p.prenom} ${x.p.nom} ${x.p.email}`).includes(norm(recherche.trim()))).sort((a, b) => b.aTraiter - a.aTraiter || `${a.p.nom} ${a.p.prenom}`.localeCompare(`${b.p.nom} ${b.p.prenom}`, "fr", { sensitivity: "base" }));
-  const sel = profs.find((x) => x.p.id === selId) || null;
-  const selP = sel?.p || (data.professeurs || []).find((p) => p.id === selId) || null;
-  const principaux = profs.filter((x) => x.p.principal !== false);
-  const dansVolet = (g, k) => k === "Retard" ? ficheNonSoumiseEchue(g, data) : etapeFiche(g) === k;
-  const lignesVolet = (k) => (k === "Retard" ? profs : principaux).map((x) => {
-    const fichesEtape = fichesDe(x.p).filter((g) => dansVolet(g, k));
-    if (!fichesEtape.length) return null;
-    return {
-      ...x,
-      fiche: fichesEtape[0],
-      nbFiches: fichesEtape.length,
-      heures: fichesEtape.reduce((h, g) => h + heuresDe(g.id), 0),
-      enAttente: fichesEtape.reduce((n, g) => n + seancesDe(g.id).filter((s) => s.statut === "EnAttente").length, 0),
-      aTraiter: k === "Soumise"
-    };
-  }).filter(Boolean);
-  const voletsListe = [
-    ["Brouillon", "Brouillons", "Professeurs"],
-    ["Retard", "Non soumises", "Fiches des mois pass\xE9s pas encore soumises par les professeurs"],
-    ["Soumise", "\xC0 valider", "Iliass Elmzioui"],
-    ["ValideeIliass", "En paiement", "Paiement en cours de traitement"]
-  ].map(([k, label, qui]) => {
-    const lignes = lignesVolet(k);
-    return { k, label, qui, lignes, nb: lignes.reduce((n, x) => n + x.nbFiches, 0), action: k === "Soumise" };
-  }).filter((v) => v.lignes.length > 0 || v.k === "Retard");
-  {
-    const lignesTous = principaux.filter((x) => !x.p.type || x.p.type === "Vacataire").map((x) => ({ ...x, fiche: null, nbFiches: 0, heures: 0, enAttente: 0, aTraiter: false })).sort((a, b) => `${a.p.nom} ${a.p.prenom}`.localeCompare(`${b.p.nom} ${b.p.prenom}`, "fr", { sensitivity: "base" }));
-    voletsListe.unshift({ k: "Tous", label: "Tous", qui: "Enseignants vacataires principaux", lignes: lignesTous, nb: lignesTous.length, action: false });
-  }
-  const modeVolets = !filtre && !recherche.trim();
-  const voletActif = voletsListe.find((v) => v.k === voletListe) || voletsListe[0] || null;
-  const lignesListe = modeVolets ? voletActif?.lignes || [] : principaux;
-  const vueSimple = modeVolets && voletActif?.k === "Tous";
-  const choisir = (x) => {
-    setSelId(x.p.id);
-    setFicheOuverteId(null);
-    setEtapeVolet(modeVolets && voletActif?.k !== "Tous" ? voletActif?.k || "" : "");
+  const profs = (data.professeurs || []).filter((p) => p.statut !== "Inactif" || fiches.some((f) => f.professeurId === p.id));
+  const selP = (data.professeurs || []).find((p) => p.id === selId) || null;
+  const ouvrirProf = (p, fiche, ordre) => {
+    ordreTableau.current = ordre || ordreTableau.current;
+    dernierProf.current = p.id;
+    ficheDepuisTableau.current = !!fiche;
+    setSelId(p.id);
+    setFicheOuverteId(fiche ? fiche.id : null);
+    if (fiche) setOnglet("pointage");
   };
-  const filtreFiches = filtre || etapeVolet;
+  const retourTableau = () => {
+    setSelId(null);
+    setFicheOuverteId(null);
+  };
+  const fermerFiche = () => ficheDepuisTableau.current ? retourTableau() : setFicheOuverteId(null);
+  const voisin = (pas) => {
+    const l = ordreTableau.current;
+    const i = l.indexOf(selId);
+    return i < 0 ? null : (data.professeurs || []).find((p) => p.id === l[i + pas]) || null;
+  };
   const initiales = (p) => `${String(p.nom || "").charAt(0)}${String(p.prenom || "").charAt(0)}`.toUpperCase() || "?";
   const nomComplet = (p) => `${String(p.nom || "").toUpperCase()} ${p.prenom || ""}`.trim();
   const basculerPrincipal = async (p) => {
@@ -15923,99 +15983,18 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
   const vide = (texte) => /* @__PURE__ */ React.createElement("div", { style: { color: C.muted, fontSize: 13, padding: 10 } }, texte);
   const ligneInfo = (label, valeur) => /* @__PURE__ */ React.createElement("div", { key: label, style: { display: "flex", justifyContent: "space-between", gap: 12, padding: "7px 0", borderBottom: `1px solid ${C.light}`, fontSize: 13 } }, /* @__PURE__ */ React.createElement("span", { style: { color: C.muted } }, label), /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 600, color: "#1f2937", textAlign: "right", overflowWrap: "anywhere" } }, valeur || "\u2014"));
   return /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("style", null, `
-        .eco-pp{display:grid;grid-template-columns:minmax(300px,360px) minmax(0,1fr);grid-template-rows:auto 1fr;gap:12px 14px;align-items:start}
-        .eco-pp > .eco-pp-circuit{grid-column:1;grid-row:1}
-        .eco-pp > .eco-pp-liste{grid-column:1;grid-row:2}
-        .eco-pp > .eco-pp-detail{grid-column:2;grid-row:1 / span 2}
-        .eco-pp.eco-pp-ajuste{height:var(--hauteur-zone);grid-template-rows:auto minmax(0,1fr);align-items:stretch}
-        @media (min-width: 761px){
-          .eco-pp > .eco-pp-circuit{grid-column:1 / -1;grid-row:1;flex-direction:row;flex-wrap:wrap;align-items:stretch}
-          .eco-pp > .eco-pp-liste{grid-column:1;grid-row:2}
-          .eco-pp > .eco-pp-detail{grid-column:2;grid-row:2}
-          .eco-pp-apayer{flex:0 0 auto;display:flex;align-items:center;gap:12px;padding:8px 16px !important}
-          .eco-pp-apayer > div:nth-child(2){font-size:20px !important}
-          .eco-pp-circuit .eco-pp-etapes{flex:1 1 560px;grid-template-columns:repeat(4,minmax(0,1fr))}
-          .eco-pp-circuit .eco-pp-etape{padding:5px 8px}
-          .eco-pp-circuit .eco-pp-etape > span:first-child{width:30px !important;height:30px !important;font-size:13px !important}
-          .eco-pp-mois{flex:0 1 340px}
-          .eco-pp-mois > button{display:none !important}
-          .eco-pp-liste-tete > div:nth-child(2){display:none}
-          .eco-pp-liste-tete > div:first-child{margin-bottom:6px !important}
-          .eco-pp-liste-tete > div:first-child input{padding-top:5px !important;padding-bottom:5px !important}
-          .eco-pp-liste-tete > div:last-child{margin-bottom:6px !important}
-          .eco-pp-liste-tete > div:last-child button{padding-top:4px !important;padding-bottom:4px !important}
-        }
-        .eco-pp-ajuste > .eco-pp-liste{position:static;max-height:none;min-height:0;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box}
-        .eco-pp-ajuste .eco-pp-liste-tete{flex:none}
-        .eco-pp-ajuste .eco-pp-liste-corps{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin}
-          .eco-pp-ajuste .eco-vp-tete{position:sticky;top:0;z-index:2}
-        .eco-pp-ajuste > .eco-pp-detail{min-height:0}
+        .eco-pp-ajuste{height:var(--hauteur-zone)}
+        .eco-pp-ajuste > .eco-pp-detail{height:100%}
         .eco-pp-ajuste > .eco-pp-detail > div{height:100%;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden}
         .eco-pp-ajuste > .eco-pp-detail > div > div:first-child{flex:none}
         .eco-pp-ajuste .eco-pp-detail .eco-pp-rail-zone{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin}
         .eco-pp-ajuste .eco-pp-detail .eco-pp-rail{top:0}
-        .eco-pp-circuit{display:flex;flex-direction:column;gap:8px;min-width:0}
-        .eco-pp-etapes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-        .eco-pp-etape{display:flex;align-items:center;gap:8px;width:100%;min-width:0;text-align:left;border-radius:11px;padding:6px 8px;cursor:pointer;font-family:inherit;color:#1a2f5e;background:#fff;box-sizing:border-box}
-        .eco-pp-etape > *{min-width:0}
-        .eco-pp-etape:hover{filter:brightness(.97)}
-        @media (max-width: 1100px){
-          .eco-pp{grid-template-columns:minmax(260px,300px) minmax(0,1fr)}
-        }
-        .eco-pp-liste{background:#fff;border:1px solid ${C.border};border-radius:14px;padding:8px;max-height:calc(100vh - 24px);overflow-y:auto;position:sticky;top:8px}
-        .eco-pp-item{display:block;width:100%;text-align:left;border:1px solid ${C.border};border-radius:11px;padding:9px 11px;margin-bottom:6px;cursor:pointer;font-family:inherit;background:#fff;transition:transform .15s}
-        .eco-pp-item:hover{transform:translateX(2px)}
         .eco-pp-source{transition:transform .15s, box-shadow .15s}
         .eco-pp-source:hover{transform:translateX(2px);box-shadow:0 4px 12px -8px rgba(20,30,60,.45)}
-        .eco-pp-retour{display:none}
-        .eco-vp{border-radius:12px;overflow:clip;border:1px solid ${C.border};background:#fff}
-        .eco-vp + .eco-vp{margin-top:10px}
-        .eco-vp-tete{color:#fff;padding:8px 11px 9px;display:flex;flex-direction:column;gap:6px}
-        .eco-vp-tete-l1,.eco-vp-tete-l2{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
-        .eco-vp-tete-l2{font-size:11.5px;font-weight:600}
-        .eco-vp-titre{font-size:13.5px;font-weight:800;min-width:0}
-        .eco-vp-total{font-size:15px;font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
-        .eco-vp-tri{display:inline-flex;flex-shrink:0;padding:2px;border-radius:999px;background:rgba(255,255,255,.18)}
-        .eco-vp-tri button{border:none;background:transparent;color:#fff;font-family:inherit;font-size:11px;font-weight:700;line-height:1.1;padding:4px 9px;border-radius:999px;cursor:pointer;white-space:nowrap}
-        .eco-vp-tri button[aria-pressed=true]{background:#fff;color:#1e293b}
-        .eco-vp-mois{display:flex;flex-wrap:wrap;gap:5px}
-        .eco-vp-mois button{display:inline-flex;align-items:center;gap:5px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-family:inherit;font-size:11px;font-weight:700;line-height:1.2;padding:3px 8px;border-radius:999px;cursor:pointer}
-        .eco-vp-mois button b{font-weight:900;opacity:.85}
-        .eco-vp-mois button[aria-pressed=true]{background:#fff;color:#1e293b;border-color:#fff}
-        .eco-vp-legende{display:flex;flex-wrap:wrap;gap:3px 9px;font-size:10.5px}
-        .eco-vp-legende span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
-        .eco-vp-legende i{width:9px;height:9px;border-radius:3px;border:1px solid rgba(255,255,255,.7)}
-        .eco-vp-ligne{position:relative;border-top:1px solid #EEF2F7;background:#fff;transition:background .15s}
-        .eco-vp-ligne:hover{background:var(--vp-fond)}
-        .eco-vp-ligne.actif{background:#FFF1E6;box-shadow:inset 4px 0 0 #C2410C}
-        .eco-vp-bouton{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;border:none;background:transparent;text-align:left;font-family:inherit;color:#1f2937;padding:7px 11px 8px;cursor:pointer}
-        .eco-vp-bouton:focus-visible{outline:2px solid var(--vp);outline-offset:-2px}
-        .eco-vp-avatar{position:relative;grid-row:1 / span 2;width:36px;height:36px;border-radius:50%;padding:3px;box-sizing:border-box;display:flex}
-        .eco-vp-avatar > span{flex:1;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:900}
-        .eco-vp-avatar > b{position:absolute;right:-5px;bottom:-3px;min-width:16px;height:16px;box-sizing:border-box;padding:0 3px;border-radius:999px;background:#1E3A6E;color:#fff;border:1.5px solid #fff;font-size:9.5px;line-height:13px;text-align:center}
-        .eco-vp-nom{font-size:12.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-        .eco-vp-principal{font-size:13px;font-weight:900;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-        .eco-vp-contenu{display:flex;flex-wrap:wrap;gap:3px 4px;min-width:0}
-        .eco-vp-sous{font-size:10.5px;font-weight:600;color:#64748B;text-align:right;white-space:nowrap}
-        .eco-vp-bouton em{font-style:normal;color:#B45309;font-weight:800}
-        .eco-vp-principal em{font-size:10.5px}
-        .eco-vp-puce{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:6px;background:var(--vp-fond);color:#334155;font-size:10.5px;font-weight:700;line-height:1.5;white-space:nowrap}
-        .eco-vp-ligne:hover .eco-vp-puce,.eco-vp-ligne.actif .eco-vp-puce{background:#fff}
-        .eco-vp-puce b{font-weight:900;color:#0f172a}
-        .eco-vp-avalider{align-self:flex-start;width:fit-content;max-width:100%;margin-top:8px;padding:3px 10px;border-radius:999px;background:#FEF3C7;color:#92400E;font-size:12px;font-weight:800}
-.eco-vp-ligne .eco-vp-puce.attente{background:#FEF3C7;color:#92400E}
-        .eco-vp-ligne .eco-vp-puce.pret{background:#DCFCE7;color:#166534}
-        .eco-vp-frise{display:grid;grid-template-columns:repeat(12,minmax(0,16px));gap:2px;width:100%}
-        .eco-vp-frise i{height:16px;border-radius:4px;background:#EEF2F7;color:#94A3B8;font-style:normal;font-size:9px;font-weight:800;display:flex;align-items:center;justify-content:center}
-        .eco-vp-frise i.plein{color:#fff}
-        .eco-vp-frise i.courant{box-shadow:0 0 0 1.5px #C2410C}
-        .eco-vp-jauge{position:absolute;left:0;bottom:0;height:2px;background:var(--vp);opacity:.6;border-radius:0 2px 2px 0}
-        .eco-vp-actions{display:flex;flex-direction:column;gap:4px;padding:0 11px 9px 57px}
-        .eco-vp-actions > div{display:flex;align-items:center;gap:8px;font-size:11px;color:#334155}
-        .eco-vp-actions > div > span{flex:1;min-width:0;font-weight:600}
-        .eco-vp-actions b{white-space:nowrap}
-        .eco-vp-actions button{border:1px solid #F59E0B;background:#FEF3C7;color:#92400E;font-family:inherit;font-size:10.5px;font-weight:900;border-radius:999px;padding:3px 9px;cursor:pointer;white-space:nowrap}
-        .eco-vp-actions button.paye{border-color:#15803D;background:#15803D;color:#fff}
+        .eco-pp-nav{border:1px solid ${C.border};background:#fff;color:#1a2f5e;border-radius:8px;padding:7px 12px;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;white-space:nowrap}
+        .eco-pp-nav:hover{background:#EEF2F7}
+        .eco-pp-info{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:5px 10px;border-radius:8px;background:#fff;color:#334155;border:1px solid ${C.border}}
+        .eco-pp-info button{border:none;background:none;color:#475569;cursor:pointer;padding:0;font-size:13px;line-height:1}
         .eco-pp-rail-zone{display:flex;gap:14px;align-items:flex-start}
         .eco-pp-rail{display:flex;flex-direction:column;gap:3px;flex-shrink:0;width:96px;padding:6px;background:#F8FAFC;border:1px solid ${C.border};border-radius:12px;position:sticky;top:8px;box-sizing:border-box}
         .eco-pp-rail-btn{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;border:none;border-left:3px solid transparent;border-radius:0 9px 9px 0;padding:8px 4px 7px;cursor:pointer;font-family:inherit;font-size:11px;line-height:1.15;text-align:center;transition:background .15s,color .15s}
@@ -16029,20 +16008,10 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
         .eco-pp-ticket-milieu::after{bottom:-8px}
         @media (max-width: 760px){
           .eco-pp-rail-zone{flex-direction:column;gap:10px}
+          .eco-pp-rail-contenu{width:100%}
           .eco-pp-rail{flex-direction:row;width:100%;overflow-x:auto;position:static}
           .eco-pp-rail-btn{flex:0 0 auto;width:auto;min-width:74px;border-left:none;border-bottom:3px solid transparent;border-radius:9px 9px 0 0}
           .eco-pp-ticket-milieu{padding:8px 10px}
-        }
-        @media (max-width: 760px){
-          .eco-pp{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
-          .eco-pp > *{grid-column:auto !important;grid-row:auto !important}
-          .eco-pp > .eco-pp-circuit{order:-1}
-          .eco-pp-etapes{grid-template-columns:repeat(2,minmax(0,1fr))}
-          .eco-pp-liste{position:static;max-height:none}
-          .eco-pp.detail .eco-pp-liste,.eco-pp.detail .eco-pp-circuit{display:none}
-          .eco-pp:not(.detail) .eco-pp-detail{display:none}
-          .eco-pp-retour{display:inline-flex}
-          .eco-pp-indic{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
         }
       `), /* @__PURE__ */ React.createElement(
     PageHeader,
@@ -16069,7 +16038,7 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
             fontFamily: "inherit",
             fontWeight: 800,
             fontSize: 12.5,
-            background: vue === k ? "linear-gradient(135deg, #712B13 0%, #C2410C 100%)" : "transparent",
+            background: vue === k ? C.navy : "transparent",
             color: vue === k ? "#fff" : "#475569",
             display: "inline-flex",
             alignItems: "center",
@@ -16092,106 +16061,47 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
       },
       "\u{1F9EA} Voir comme ce professeur \u2192"
     )))), /* @__PURE__ */ React.createElement("p", { style: { fontSize: 11.5, color: C.muted, margin: "12px 0 0" } }, "Le bouton ouvre le mode test sur la page Pointage du professeur (lecture de ses fiches, sans son mot de passe). Quittez le mode test avec \xAB \u2715 Quitter \xBB dans le bandeau du haut."));
-  })(), vue === "fiches" && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(ZoneAjusteeEcran, { className: `eco-pp${selP ? " detail" : ""}`, classeAjustee: "eco-pp-ajuste" }, /* @__PURE__ */ React.createElement("div", { className: "eco-pp-liste" }, /* @__PURE__ */ React.createElement("div", { className: "eco-pp-liste-tete" }, /* @__PURE__ */ React.createElement("div", { style: { position: "relative", marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
-    "input",
+  })(), vue === "fiches" && /* @__PURE__ */ React.createElement(React.Fragment, null, !selP ? /* @__PURE__ */ React.createElement(
+    TableauFichesProfesseurs,
     {
-      value: recherche,
-      onChange: (e) => setRecherche(e.target.value),
-      onKeyDown: (e) => e.key === "Escape" && setRecherche(""),
-      placeholder: "\u{1F50D} Rechercher un professeur\u2026",
-      style: { width: "100%", boxSizing: "border-box", padding: "8px 32px 8px 10px", borderRadius: 9, border: `1px solid ${C.border}`, fontFamily: "inherit", fontSize: 12.5 }
-    }
-  ), recherche && /* @__PURE__ */ React.createElement(
-    "button",
-    {
-      type: "button",
-      onClick: () => setRecherche(""),
-      title: "Effacer la recherche",
-      "aria-label": "Effacer la recherche",
-      style: {
-        position: "absolute",
-        right: 6,
-        top: "50%",
-        transform: "translateY(-50%)",
-        width: 22,
-        height: 22,
-        borderRadius: "50%",
-        border: "none",
-        background: "#E2E8F0",
-        color: "#334155",
-        fontSize: 12,
-        fontWeight: 900,
-        lineHeight: 1,
-        cursor: "pointer",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center"
-      }
-    },
-    "\u2715"
-  )), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11.5, color: C.muted, padding: "0 4px 6px" } }, principaux.length, " professeur", principaux.length > 1 ? "s" : "", " principa", principaux.length > 1 ? "ux" : "l", filtre ? ` \xB7 filtre \xAB ${STATUTS_POINTAGE[filtre].label} \xBB` : modeVolets ? " \xB7 fiches de tous les mois" : ` \xB7 ${moisLabel(mois)}`), modeVolets && voletsListe.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 2, padding: 3, background: C.light, borderRadius: 11, marginBottom: 8 } }, voletsListe.map((v) => {
-    const actif = voletActif?.k === v.k;
-    const couleur = v.action ? ROUGE_ACTION : COULEURS_CHEVRONS_POINTAGE[v.k];
-    return /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        key: v.k,
-        type: "button",
-        onClick: () => (setVoletListe(v.k), setEtapeVolet(v.k === "Tous" ? "" : v.k)),
-        title: `${v.label} \u2014 ${v.qui}${v.action ? " \u2014 action requise" : ""}`,
-        style: { flex: "1 1 auto", display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 4, border: "none", borderRadius: 9, padding: "7px 4px", cursor: "pointer", fontFamily: "inherit", fontWeight: 800, fontSize: 11.5, whiteSpace: "nowrap", background: actif ? couleur : "transparent", color: actif ? "#fff" : couleur, boxShadow: actif ? `0 4px 10px -4px ${couleur}aa` : "none" }
-      },
-      v.label,
-      /* @__PURE__ */ React.createElement("span", { style: { minWidth: 17, height: 17, padding: "0 4px", boxSizing: "border-box", borderRadius: 999, background: actif ? "#fff" : couleur, color: actif ? couleur : "#fff", fontSize: 10, fontWeight: 900, display: "inline-flex", alignItems: "center", justifyContent: "center" } }, v.nb)
-    );
-  }))), /* @__PURE__ */ React.createElement("div", { className: "eco-pp-liste-corps" }, lignesListe.length === 0 ? /* @__PURE__ */ React.createElement("div", { style: { padding: 20, textAlign: "center", color: C.muted, fontSize: 12.5 } }, modeVolets ? voletActif?.k === "Retard" ? "\u2705 Toutes les fiches des mois pass\xE9s ont \xE9t\xE9 soumises." : "Aucune fiche en cours." : "Aucun professeur pour ce filtre.") : /* @__PURE__ */ React.createElement(
-    ListeVoletPointage,
-    {
-      key: filtre || (modeVolets ? voletActif?.k : "recherche"),
-      groupe: lignesListe,
-      vueSimple,
-      annee,
-      moisAnnee: moisDeAnneeUniversitaire(annee, moisDebutAnneeUniversitaire(data.semestresDates)),
-      seances: data.pointageSeances || [],
+      key: "tableau",
+      data,
+      professeurs: profs,
       fichesDe,
       nomComplet,
       initiales,
-      selId: selP?.id,
-      choisir: (p) => choisir({ p }),
+      annee,
+      setAnnee,
+      filtre,
+      setFiltre,
+      recherche,
+      setRecherche,
+      options: optionsTableau,
+      setOptions: setOptionsTableau,
       montants: peutVoirMontants,
-      estEchue: modeVolets && voletActif?.k === "Retard" ? (g) => ficheNonSoumiseEchue(g, data) : null,
-      jourDebut: jourDebutFichePrev(data),
-      marquer: peutMarquerPayeeVolet ? (fiche, payee) => marquerFichePayeeSP({ fiches: [fiche], payee, user, setData, toast }) : null
+      marquer: peutMarquerPayeeVolet ? (fiche, payee) => marquerFichePayeeSP({ fiches: [fiche], payee, user, setData, toast }) : null,
+      ouvrir: ouvrirProf,
+      retourId: dernierProf.current
     }
-  ))), /* @__PURE__ */ React.createElement("div", { className: "eco-pp-detail", style: { minWidth: 0 } }, !selP ? /* @__PURE__ */ React.createElement(Card, { style: { padding: 30, textAlign: "center", color: C.muted, fontSize: 13 } }, "Choisissez un professeur dans la liste pour afficher sa fiche.") : /* @__PURE__ */ React.createElement(Card, { style: { padding: 16 } }, (() => {
-    const ficheMoisSel = fiches.find((f) => f.professeurId === selP.id && f.mois === mois) || null;
+  ) : /* @__PURE__ */ React.createElement(ZoneAjusteeEcran, { key: "professeur", className: "eco-pp", classeAjustee: "eco-pp-ajuste" }, /* @__PURE__ */ React.createElement("div", { className: "eco-pp-detail", style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement(Card, { style: { padding: 16 } }, (() => {
     const creneaux = creneauxUniquesDe(selP).filter((e) => e.typeRecurrence !== "Unique").length;
     const connexions = (data.connexions || []).filter((c) => selP.email && String(c.userEmail || "").toLowerCase() === String(selP.email).toLowerCase()).map((c) => `${c.dateConnexion || ""} ${c.heureConnexion || ""}`.trim()).sort();
     const derniere = connexions[connexions.length - 1] || "";
     const derniereLabel = derniere ? `${formatDateFR(derniere.slice(0, 10)) || derniere.slice(0, 10)}${derniere.length > 10 ? ` \xB7 ${derniere.slice(11, 16)}` : ""}` : "jamais";
-    return /* @__PURE__ */ React.createElement("div", { style: { margin: "-16px -16px 14px", borderRadius: "14px 14px 0 0", overflow: "hidden", borderBottom: `1px solid ${C.border}` } }, /* @__PURE__ */ React.createElement("div", { style: { background: "linear-gradient(120deg, #712B13 0%, #993C1D 55%, #C2410C 100%)", padding: "14px 16px", display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        className: "eco-pp-retour",
-        onClick: () => setSelId(null),
-        style: { border: "1px solid rgba(255,255,255,.35)", background: "rgba(255,255,255,.12)", color: "#fff", borderRadius: 8, padding: "5px 10px", fontFamily: "inherit", cursor: "pointer" }
-      },
-      "\u2190 Retour"
-    ), /* @__PURE__ */ React.createElement("span", { style: { width: 48, height: 48, borderRadius: "50%", background: "#F5C4B3", color: "#4A1B0C", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 900, fontSize: 16, flexShrink: 0 } }, initiales(selP)), /* @__PURE__ */ React.createElement("span", { style: { flex: "1 1 200px", minWidth: 0 } }, /* @__PURE__ */ React.createElement("span", { style: { display: "block", fontSize: 18, fontWeight: 900, color: "#FAECE7" } }, nomComplet(selP)), /* @__PURE__ */ React.createElement("span", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", fontSize: 12, color: "#F5C4B3" } }, /* @__PURE__ */ React.createElement("span", null, [selP.type, selP.statut, selP.telephone].filter(Boolean).join(" \xB7 ")), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 10.5, fontWeight: 800, padding: "1px 8px", borderRadius: 999, background: selP.principal === false ? "#EEEDFE" : "#E6F1FB", color: selP.principal === false ? "#3C3489" : "#0C447C" } }, selP.principal === false ? "\u{1F501} Alternatif" : "\u{1F468}\u200D\u{1F3EB} Principal"), canEdit && /* @__PURE__ */ React.createElement(
+    return /* @__PURE__ */ React.createElement("div", { style: { margin: "-16px -16px 14px", borderRadius: "14px 14px 0 0", overflow: "hidden", borderBottom: `1px solid ${C.border}` } }, /* @__PURE__ */ React.createElement("div", { style: { background: "#F8FAFC", padding: "12px 16px", display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "eco-pp-nav", onClick: retourTableau, title: "Revenir au tableau des professeurs" }, "\u2190 Tableau"), /* @__PURE__ */ React.createElement("span", { style: { width: 44, height: 44, borderRadius: "50%", background: "#E2E8F4", color: C.navy, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 900, fontSize: 16, flexShrink: 0 } }, initiales(selP)), /* @__PURE__ */ React.createElement("span", { style: { flex: "1 1 200px", minWidth: 0 } }, /* @__PURE__ */ React.createElement("span", { style: { display: "block", fontSize: 18, fontWeight: 900, color: C.navy } }, nomComplet(selP)), /* @__PURE__ */ React.createElement("span", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", fontSize: 12, color: "#475569" } }, /* @__PURE__ */ React.createElement("span", null, [selP.type, selP.statut, selP.telephone].filter(Boolean).join(" \xB7 ")), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 10.5, fontWeight: 800, padding: "1px 8px", borderRadius: 999, background: selP.principal === false ? "#EEEDFE" : "#E6F1FB", color: selP.principal === false ? "#3C3489" : "#0C447C" } }, selP.principal === false ? "\u{1F501} Alternatif" : "\u{1F468}\u200D\u{1F3EB} Principal"), canEdit && /* @__PURE__ */ React.createElement(
       "button",
       {
         type: "button",
         onClick: () => basculerPrincipal(selP),
         title: selP.principal === false ? "Passer parmi les professeurs principaux" : "Passer parmi les professeurs alternatifs",
-        style: { border: "1px solid rgba(255,255,255,.35)", background: "rgba(255,255,255,.12)", color: "#fff", borderRadius: 999, padding: "2px 10px", fontSize: 11, fontWeight: 800, fontFamily: "inherit", cursor: "pointer" }
+        style: { border: `1px solid ${C.border}`, background: "#fff", color: "#334155", borderRadius: 999, padding: "2px 10px", fontSize: 11, fontWeight: 800, fontFamily: "inherit", cursor: "pointer" }
       },
       selP.principal === false ? "\u21C4 Passer en principal" : "\u21C4 Passer en alternatif"
     ))), selP.email && /* @__PURE__ */ React.createElement(
       "span",
       {
         title: "Login ECOGEST",
-        style: { display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12, padding: "5px 10px", borderRadius: 8, background: "rgba(255,255,255,.14)", color: "#FAECE7", border: "1px solid rgba(255,255,255,.18)" }
+        className: "eco-pp-info"
       },
       "\u{1F464} ",
       selP.email,
@@ -16200,8 +16110,7 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
         {
           type: "button",
           title: "Copier le login",
-          onClick: () => navigator.clipboard?.writeText(selP.email).then(() => toast("\u{1F4CB} Login copi\xE9"), () => toast("\u26A0\uFE0F Copie impossible")),
-          style: { border: "none", background: "none", color: "#F5C4B3", cursor: "pointer", padding: 0, fontSize: 13, lineHeight: 1 }
+          onClick: () => navigator.clipboard?.writeText(selP.email).then(() => toast("\u{1F4CB} Login copi\xE9"), () => toast("\u26A0\uFE0F Copie impossible"))
         },
         "\u29C9"
       )
@@ -16209,7 +16118,7 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
       "span",
       {
         title: "Mot de passe ECOGEST (liste prot\xE9g\xE9e ECOGEST_Acces) \u2014 visible par l'administrateur uniquement",
-        style: { display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12, padding: "5px 10px", borderRadius: 8, background: "rgba(255,255,255,.14)", color: "#FAECE7", border: "1px solid rgba(255,255,255,.18)" }
+        className: "eco-pp-info"
       },
       "\u{1F511} ",
       selP.motDePasse ? mdpVisible === selP.id ? selP.motDePasse : "\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022" : "non d\xE9fini",
@@ -16218,12 +16127,14 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
         {
           type: "button",
           title: mdpVisible === selP.id ? "Masquer" : "Afficher 20 secondes",
-          onClick: () => basculerMdp(selP.id),
-          style: { border: "none", background: "none", color: "#F5C4B3", cursor: "pointer", padding: 0, fontSize: 13, lineHeight: 1 }
+          onClick: () => basculerMdp(selP.id)
         },
         mdpVisible === selP.id ? "\u{1F648}" : "\u{1F441}"
       )
-    )));
+    ), [
+      [voisin(-1), "\u2039", "Professeur pr\xE9c\xE9dent"],
+      [voisin(1), "\u203A", "Professeur suivant"]
+    ].map(([p, signe, titre]) => /* @__PURE__ */ React.createElement("button", { key: signe, type: "button", className: "eco-pp-nav", disabled: !p, "aria-label": titre, title: p ? `${titre} : ${nomComplet(p)}` : titre, onClick: () => p && ouvrirProf(p, null), style: p ? void 0 : { opacity: 0.4, cursor: "default" } }, signe))));
   })(), /* @__PURE__ */ React.createElement("div", { className: "eco-pp-rail-zone" }, /* @__PURE__ */ React.createElement("nav", { className: "eco-pp-rail", "aria-label": "Rubriques du professeur" }, ONGLETS.map(([k, label]) => {
     const actif = onglet === k;
     const coul = COULEURS_ONGLETS_PROF[k] || COULEURS_ONGLETS_PROF.pointage;
@@ -16238,7 +16149,8 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
         className: "eco-pp-rail-btn",
         onClick: () => {
           setOnglet(k);
-          if (k !== "pointage") setFicheOuverteId(null);
+          setFicheOuverteId(null);
+          ficheDepuisTableau.current = false;
         },
         style: {
           background: actif ? coul.fond : "transparent",
@@ -16367,33 +16279,25 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
       user,
       toast,
       ficheImposeeId: ficheOuverteId,
-      onFermerFiche: () => setFicheOuverteId(null)
+      onFermerFiche: fermerFiche
     }
-  ) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, fichesDe(selP).length === 0 && /* @__PURE__ */ React.createElement("div", { style: { color: C.muted, fontSize: 13, padding: 10 } }, "Aucune fiche de pointage pour ", annee, "."), filtreFiches && fichesDe(selP).length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", fontSize: 12, color: C.muted, padding: "2px 2px 4px" } }, /* @__PURE__ */ React.createElement("span", null, "Filtre \xAB ", filtreFiches === "Retard" ? "Mois pass\xE9s non soumis" : STATUTS_POINTAGE[filtreFiches]?.label || filtreFiches, " \xBB :", " ", /* @__PURE__ */ React.createElement("strong", { style: { color: C.navy } }, fichesDe(selP).filter((f) => dansVolet(f, filtreFiches)).length, " fiche(s) sur ", fichesDe(selP).length)), /* @__PURE__ */ React.createElement(
-    "button",
-    {
-      type: "button",
-      onClick: () => (setFiltre(""), setEtapeVolet("")),
-      style: { border: "none", background: "#F1F5F9", color: "#334155", borderRadius: 999, padding: "3px 10px", fontSize: 11.5, fontWeight: 700, fontFamily: "inherit", cursor: "pointer" }
-    },
-    "\u2715 Afficher toutes les fiches"
-  )), fichesDe(selP).filter((f) => !filtreFiches || dansVolet(f, filtreFiches)).map((f) => {
+  ) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, fichesDe(selP).length === 0 && /* @__PURE__ */ React.createElement("div", { style: { color: C.muted, fontSize: 13, padding: 10 } }, "Aucune fiche de pointage pour ", annee, "."), fichesDe(selP).map((f) => {
     const ss = seancesDe(f.id);
     const attente = ss.filter((s) => s.statut === "EnAttente").length;
     const k = etapeFiche(f);
-    const enAction = k === "Soumise";
-    const couleurTalon = enAction ? ROUGE_ACTION : COULEURS_CHEVRONS_POINTAGE[k] || "#64748B";
+    const nonSoumise = ficheNonSoumiseEchue(f, data);
+    const couleurs = ETATS_FICHES[nonSoumise ? "Retard" : k] || ETATS_FICHES.Brouillon;
     const [an, mo] = String(f.mois || "").split("-");
     const MOIS_TICKET = ["JANV.", "F\xC9VR.", "MARS", "AVR.", "MAI", "JUIN", "JUIL.", "AO\xDBT", "SEPT.", "OCT.", "NOV.", "D\xC9C."];
     const circuit = {
-      Brouillon: "Brouillon \u2014 saisie en cours par le professeur",
+      Brouillon: nonSoumise ? `Non soumise par le professeur \xB7 p\xE9riode termin\xE9e le ${formatDateFR(periodeFichePrev(f.mois, jourDebutFichePrev(data)).fin)}` : "Brouillon \u2014 saisie en cours par le professeur",
       Soumise: "Soumise \xB7 en attente de validation par Iliass Elmzioui",
       ValideeIliass: "Valid\xE9e par Iliass Elmzioui \xB7 paiement en cours de traitement",
       Terminee: `\u{1F4B5} Pay\xE9e le ${formatDateFR(f.datePaiement)}${f.payePar ? ` \xB7 par ${f.payePar}` : ""}`
     }[k] || STATUTS_POINTAGE[f.statut]?.label || f.statut;
     const tarif = parseFloat(selP.tarifHoraire) || 0;
     const montant = heuresDe(f.id) * tarif;
-    return /* @__PURE__ */ React.createElement("button", { key: f.id, type: "button", className: "eco-pp-ticket", onClick: () => setFicheOuverteId(f.id), title: `Ouvrir la fiche de ${moisLabel(f.mois)}` }, /* @__PURE__ */ React.createElement("span", { style: { flexShrink: 0, minWidth: 76, padding: "10px 8px", background: couleurTalon, color: "#fff", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", lineHeight: 1.1 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 11, fontWeight: 900, letterSpacing: "0.06em" } }, MOIS_TICKET[parseInt(mo, 10) - 1] || ""), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 19, fontWeight: 900 } }, an)), /* @__PURE__ */ React.createElement("span", { className: "eco-pp-ticket-milieu" }, /* @__PURE__ */ React.createElement("span", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: 14, color: "#1f2937" } }, ss.length, " s\xE9ance", ss.length > 1 ? "s" : "", " \xB7 ", heuresDe(f.id), " h"), attente > 0 && /* @__PURE__ */ React.createElement("span", { style: { fontSize: 11, fontWeight: 800, padding: "1px 8px", borderRadius: 999, background: "#FEF3C7", color: "#92400E" } }, attente, " en attente")), /* @__PURE__ */ React.createElement("span", { style: { display: "block", fontSize: 12, color: C.muted, marginTop: 3 } }, circuit)), /* @__PURE__ */ React.createElement("span", { className: "eco-pp-ticket-montant", style: { flexShrink: 0, minWidth: 128, padding: "10px 14px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 3, background: "#FFF7ED", textAlign: "center" } }, peutVoirMontants && tarif > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 10.5, fontWeight: 900, letterSpacing: "0.07em", color: "#9A3412" } }, k === "Terminee" ? "PAY\xC9" : k === "ValideeIliass" ? "\xC0 PAYER" : "MONTANT"), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 22, fontWeight: 900, color: "#7C2D12", whiteSpace: "nowrap", lineHeight: 1.1 } }, Math.round(montant).toLocaleString("fr-FR").replace(/\s/g, "."), " ", /* @__PURE__ */ React.createElement("span", { style: { fontSize: 12.5, fontWeight: 800 } }, "MAD")), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 11, fontWeight: 700, color: "#9A3412", whiteSpace: "nowrap" } }, String(heuresDe(f.id)).replace(".", ","), " h \xD7 ", String(tarif).replace(".", ","), " MAD")), /* @__PURE__ */ React.createElement("span", { style: { marginTop: 3, fontSize: 12, fontWeight: 900, color: "#fff", background: "#C2410C", borderRadius: 8, padding: "4px 12px", whiteSpace: "nowrap", boxShadow: "0 3px 8px -4px rgba(194,65,12,.7)" } }, "Ouvrir \u2192")));
+    return /* @__PURE__ */ React.createElement("button", { key: f.id, type: "button", className: "eco-pp-ticket", onClick: () => setFicheOuverteId(f.id), title: `Ouvrir la fiche de ${moisLabel(f.mois)}` }, /* @__PURE__ */ React.createElement("span", { style: { flexShrink: 0, minWidth: 76, padding: "10px 8px", background: couleurs.fond, color: couleurs.texte, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", lineHeight: 1.1 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 11, fontWeight: 900, letterSpacing: "0.06em" } }, MOIS_TICKET[parseInt(mo, 10) - 1] || ""), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 19, fontWeight: 900 } }, an)), /* @__PURE__ */ React.createElement("span", { className: "eco-pp-ticket-milieu" }, /* @__PURE__ */ React.createElement("span", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: 14, color: "#1f2937" } }, ss.length, " s\xE9ance", ss.length > 1 ? "s" : "", " \xB7 ", heuresDe(f.id), " h"), attente > 0 && /* @__PURE__ */ React.createElement("span", { style: { fontSize: 11, fontWeight: 800, padding: "1px 8px", borderRadius: 999, background: "#FEF3C7", color: "#92400E" } }, attente, " en attente")), /* @__PURE__ */ React.createElement("span", { style: { display: "block", fontSize: 12, color: C.muted, marginTop: 3 } }, circuit)), /* @__PURE__ */ React.createElement("span", { className: "eco-pp-ticket-montant", style: { flexShrink: 0, minWidth: 128, padding: "10px 14px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 3, background: "#F8FAFC", textAlign: "center" } }, peutVoirMontants && tarif > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 10.5, fontWeight: 900, letterSpacing: "0.07em", color: "#475569" } }, k === "Terminee" ? "PAY\xC9" : k === "ValideeIliass" ? "\xC0 PAYER" : "MONTANT"), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 20, fontWeight: 900, color: C.navy, whiteSpace: "nowrap", lineHeight: 1.1 } }, Math.round(montant).toLocaleString("fr-FR").replace(/\s/g, "."), " ", /* @__PURE__ */ React.createElement("span", { style: { fontSize: 12.5, fontWeight: 800 } }, "MAD")), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 11, fontWeight: 700, color: "#475569", whiteSpace: "nowrap" } }, String(heuresDe(f.id)).replace(".", ","), " h \xD7 ", String(tarif).replace(".", ","), " MAD")), /* @__PURE__ */ React.createElement("span", { style: { marginTop: 3, fontSize: 12, fontWeight: 900, color: "#fff", background: C.navy, borderRadius: 8, padding: "4px 12px", whiteSpace: "nowrap" } }, "Ouvrir \u2192")));
   }))), onglet === "vacations" && (() => {
     const tarif = parseFloat(selP.tarifHoraire) || 0;
     const terminees = fichesDe(selP).filter(ficheValidee);
@@ -16406,55 +16310,7 @@ function ProfesseursPointage({ data, setData, role, user, toast, ouvrirPage, poi
       ["Heures (fiches valid\xE9es)", `${totalH} h`],
       ["Montant", tarif ? fmt(totalH * tarif) : "\u2014"]
     ].map(([l, v]) => /* @__PURE__ */ React.createElement("div", { key: l, style: { background: C.light, borderRadius: 10, padding: "10px 12px" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11.5, color: C.muted } }, l), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 17, fontWeight: 800, color: C.navy } }, v)))), terminees.length === 0 && /* @__PURE__ */ React.createElement("div", { style: { color: C.muted, fontSize: 13, padding: 10 } }, "Aucune vacation valid\xE9e pour ", annee, "."), terminees.map((f) => /* @__PURE__ */ React.createElement("div", { key: f.id, style: { display: "flex", justifyContent: "space-between", gap: 10, padding: "8px 0", borderBottom: `1px solid ${C.light}`, fontSize: 13 } }, /* @__PURE__ */ React.createElement("span", null, moisLabel(f.mois)), /* @__PURE__ */ React.createElement("span", { style: { color: C.muted } }, heuresDe(f.id), " h"), /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 700 } }, tarif ? fmt(heuresDe(f.id) * tarif) : "\u2014"), /* @__PURE__ */ React.createElement("span", { style: { minWidth: 150, textAlign: "right", fontWeight: 800, color: fichePayee(f) ? "#15803D" : C.orange } }, fichePayee(f) ? `\u2713 Pay\xE9e le ${formatDateFR(f.datePaiement)}` : "Paiement en cours"))));
-  })(), onglet === "documents" && (role === "administrateur" || role === "directrice") && /* @__PURE__ */ React.createElement(DocumentsProfesseur, { key: selP.id, professeur: selP, role, user, toast }))))), /* @__PURE__ */ React.createElement("aside", { className: "eco-pp-circuit" }, peutVoirMontants && (() => {
-    const aPayer = fiches.filter((g) => etapeFiche(g) === "ValideeIliass");
-    const tauxDe = (g) => parseFloat((data.professeurs || []).find((p) => p.id === g.professeurId)?.tarifHoraire) || 0;
-    const total = aPayer.reduce((s, g) => s + heuresDe(g.id) * tauxDe(g), 0);
-    const sansTaux = aPayer.filter((g) => !tauxDe(g)).length;
-    return /* @__PURE__ */ React.createElement("div", { className: "eco-pp-apayer", style: { background: COCKPIT_TDB.fond, border: `1px solid ${COCKPIT_TDB.bord}`, borderRadius: 14, padding: "12px 14px", color: "#fff" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 12.5, fontWeight: 700, color: COCKPIT_TDB.doux } }, "\xC0 payer"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 22, fontWeight: 900, lineHeight: 1.25, whiteSpace: "nowrap" } }, formatMAD(total)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 12.5, fontWeight: 600, color: COCKPIT_TDB.doux } }, aPayer.length, " fiche", aPayer.length > 1 ? "s" : "", " en cours de paiement", sansTaux > 0 ? ` \xB7 ${sansTaux} sans taux` : ""));
-  })(), /* @__PURE__ */ React.createElement("div", { className: "eco-pp-etapes" }, [
-    ["Brouillon", "Brouillons", "Professeurs"],
-    ["Soumise", "\xC0 valider", "Iliass Elmzioui"],
-    ["ValideeIliass", "Paiement en cours", "Valid\xE9es"],
-    ["Terminee", "Termin\xE9es et pay\xE9es", "Paiement effectu\xE9"]
-  ].map(([k, label, qui]) => {
-    const actif = filtre === k;
-    const n = compteurs[k];
-    const aFaire = k === "Soumise" && n > 0;
-    const couleur = aFaire ? ROUGE_ACTION : COULEURS_CHEVRONS_POINTAGE[k];
-    return /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        key: k,
-        type: "button",
-        className: "eco-pp-etape",
-        onClick: () => setFiltre(actif ? "" : k),
-        title: `${actif ? "Retirer le filtre" : `Afficher les professeurs ayant une fiche \xAB ${label} \xBB`}${aFaire ? " \u2014 action requise" : ""}`,
-        style: { border: `${actif ? 2 : 1}px solid ${actif || aFaire ? couleur : C.border}`, background: aFaire ? "#FEF2F2" : "#fff", opacity: filtre && !actif ? 0.5 : 1 }
-      },
-      /* @__PURE__ */ React.createElement("span", { style: { width: 34, height: 34, borderRadius: "50%", flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 14, fontWeight: 900, background: aFaire ? couleur : "#fff", color: aFaire ? "#fff" : couleur, border: `2.5px solid ${couleur}`, boxSizing: "border-box" } }, n),
-      /* @__PURE__ */ React.createElement("span", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ React.createElement("span", { style: { display: "block", fontSize: 13, fontWeight: 800, color: aFaire ? "#991B1B" : "#1a2f5e" } }, label), /* @__PURE__ */ React.createElement("span", { style: { display: "block", fontSize: 11, fontWeight: 600, color: aFaire ? "#991B1B" : C.muted, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, actif ? "\u2713 filtre actif \xB7 cliquer pour retirer" : aFaire ? `${qui} \xB7 action requise` : qui))
-    );
-  })), /* @__PURE__ */ React.createElement("div", { className: "eco-pp-mois", style: { display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap", background: "#fff", border: `1px solid ${C.border}`, borderRadius: 11, padding: 8 } }, filtre && /* @__PURE__ */ React.createElement(
-    "button",
-    {
-      type: "button",
-      onClick: () => setFiltre(""),
-      style: { width: "100%", border: "none", background: "#F1F5F9", color: "#334155", borderRadius: 999, padding: "5px 10px", fontSize: 12, fontWeight: 700, fontFamily: "inherit", cursor: "pointer" }
-    },
-    "\u2715 Retirer le filtre \xAB ",
-    STATUTS_POINTAGE[filtre]?.label || filtre,
-    " \xBB"
-  ), /* @__PURE__ */ React.createElement(
-    "input",
-    {
-      type: "month",
-      value: mois,
-      onChange: (e) => setMois(e.target.value || today().slice(0, 7)),
-      title: "Mois affich\xE9",
-      style: { flex: "1 1 130px", minWidth: 0, padding: "6px 10px", borderRadius: 999, border: `1px solid ${C.border}`, fontFamily: "inherit", fontSize: 12.5 }
-    }
-  ), /* @__PURE__ */ React.createElement(SelAnnee, { compact: true, label: "", value: annee, onChange: (e) => setAnnee(e.target.value) }))))), edition && /* @__PURE__ */ React.createElement(Modal, { title: `\u270F\uFE0F Modifier \u2014 ${nomComplet(edition)}`, onClose: () => setEdition(null), width: 560, hideFooterClose: true }, /* @__PURE__ */ React.createElement("div", { className: "eco-grid2", style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 14px" } }, /* @__PURE__ */ React.createElement(Input, { label: "Nom", value: edition.nom || "", onChange: (e) => setEdition((x) => ({ ...x, nom: e.target.value })) }), /* @__PURE__ */ React.createElement(Input, { label: "Pr\xE9nom", value: edition.prenom || "", onChange: (e) => setEdition((x) => ({ ...x, prenom: e.target.value })) }), /* @__PURE__ */ React.createElement(Input, { label: "E-mail", value: edition.email || "", onChange: (e) => setEdition((x) => ({ ...x, email: e.target.value })) }), /* @__PURE__ */ React.createElement(Input, { label: "T\xE9l\xE9phone", value: edition.telephone || "", maxLength: 10, onChange: (e) => setEdition((x) => ({ ...x, telephone: e.target.value.replace(/\D/g, "") })) }), /* @__PURE__ */ React.createElement(Sel, { label: "Sexe", value: edition.genre || "", onChange: (e) => setEdition((x) => ({ ...x, genre: e.target.value })) }, /* @__PURE__ */ React.createElement("option", { value: "" }, "-- Non renseign\xE9 --"), /* @__PURE__ */ React.createElement("option", { value: "M" }, "Homme (M.)"), /* @__PURE__ */ React.createElement("option", { value: "F" }, "Femme (Mme)")), /* @__PURE__ */ React.createElement(Sel, { label: "Type", value: edition.type || "Permanent", onChange: (e) => setEdition((x) => ({ ...x, type: e.target.value })) }, /* @__PURE__ */ React.createElement("option", null, "Permanent"), /* @__PURE__ */ React.createElement("option", null, "Vacataire")), /* @__PURE__ */ React.createElement(Sel, { label: "Statut", value: edition.statut || "Actif", onChange: (e) => setEdition((x) => ({ ...x, statut: e.target.value })) }, /* @__PURE__ */ React.createElement("option", null, "Actif"), /* @__PURE__ */ React.createElement("option", null, "Inactif")), /* @__PURE__ */ React.createElement(Input, { label: "Taux horaire (MAD/h)", type: "number", value: edition.tarifHoraire || "", onChange: (e) => setEdition((x) => ({ ...x, tarifHoraire: e.target.value })) })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11.5, color: C.muted, marginBottom: 12 } }, "Le CIN et les ann\xE9es universitaires se modifient dans le menu Professeurs."), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 10, justifyContent: "flex-end" } }, /* @__PURE__ */ React.createElement(Btn, { variant: "light", onClick: () => setEdition(null) }, "Annuler"), /* @__PURE__ */ React.createElement(Btn, { onClick: enregistrerCoordonnees }, "Enregistrer \u2192 SharePoint"))));
+  })(), onglet === "documents" && (role === "administrateur" || role === "directrice") && /* @__PURE__ */ React.createElement(DocumentsProfesseur, { key: selP.id, professeur: selP, role, user, toast }))))))), edition && /* @__PURE__ */ React.createElement(Modal, { title: `\u270F\uFE0F Modifier \u2014 ${nomComplet(edition)}`, onClose: () => setEdition(null), width: 560, hideFooterClose: true }, /* @__PURE__ */ React.createElement("div", { className: "eco-grid2", style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 14px" } }, /* @__PURE__ */ React.createElement(Input, { label: "Nom", value: edition.nom || "", onChange: (e) => setEdition((x) => ({ ...x, nom: e.target.value })) }), /* @__PURE__ */ React.createElement(Input, { label: "Pr\xE9nom", value: edition.prenom || "", onChange: (e) => setEdition((x) => ({ ...x, prenom: e.target.value })) }), /* @__PURE__ */ React.createElement(Input, { label: "E-mail", value: edition.email || "", onChange: (e) => setEdition((x) => ({ ...x, email: e.target.value })) }), /* @__PURE__ */ React.createElement(Input, { label: "T\xE9l\xE9phone", value: edition.telephone || "", maxLength: 10, onChange: (e) => setEdition((x) => ({ ...x, telephone: e.target.value.replace(/\D/g, "") })) }), /* @__PURE__ */ React.createElement(Sel, { label: "Sexe", value: edition.genre || "", onChange: (e) => setEdition((x) => ({ ...x, genre: e.target.value })) }, /* @__PURE__ */ React.createElement("option", { value: "" }, "-- Non renseign\xE9 --"), /* @__PURE__ */ React.createElement("option", { value: "M" }, "Homme (M.)"), /* @__PURE__ */ React.createElement("option", { value: "F" }, "Femme (Mme)")), /* @__PURE__ */ React.createElement(Sel, { label: "Type", value: edition.type || "Permanent", onChange: (e) => setEdition((x) => ({ ...x, type: e.target.value })) }, /* @__PURE__ */ React.createElement("option", null, "Permanent"), /* @__PURE__ */ React.createElement("option", null, "Vacataire")), /* @__PURE__ */ React.createElement(Sel, { label: "Statut", value: edition.statut || "Actif", onChange: (e) => setEdition((x) => ({ ...x, statut: e.target.value })) }, /* @__PURE__ */ React.createElement("option", null, "Actif"), /* @__PURE__ */ React.createElement("option", null, "Inactif")), /* @__PURE__ */ React.createElement(Input, { label: "Taux horaire (MAD/h)", type: "number", value: edition.tarifHoraire || "", onChange: (e) => setEdition((x) => ({ ...x, tarifHoraire: e.target.value })) })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11.5, color: C.muted, marginBottom: 12 } }, "Le CIN et les ann\xE9es universitaires se modifient dans le menu Professeurs."), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 10, justifyContent: "flex-end" } }, /* @__PURE__ */ React.createElement(Btn, { variant: "light", onClick: () => setEdition(null) }, "Annuler"), /* @__PURE__ */ React.createElement(Btn, { onClick: enregistrerCoordonnees }, "Enregistrer \u2192 SharePoint"))));
 }
 const AFFICHER_VACATIONS_PAYEES_PROF = false;
 const messagePaiementEnCoursProf = (genre) => `Votre fiche a \xE9t\xE9 valid\xE9e et transmise pour r\xE8glement. Vous serez ${genre === "F" ? "contact\xE9e" : genre === "M" ? "contact\xE9" : "contact\xE9(e)"} d\xE8s que vos honoraires seront disponibles.`;
@@ -52486,7 +52342,7 @@ const NAV_ITEMS = {
   seancesJour: { label: "Planification d'aujourd'hui", icon: "\u{1F3A5}" },
   guide: { label: "Guide d'utilisation", icon: "\u{1F4D6}" }
 };
-const APP_VERSION = "v3.1590.0";
+const APP_VERSION = "v3.1591.0";
 const APP_DATE = "24 Octobre 2026";
 const _adresseEcogestNormalisee = (() => {
   try {
